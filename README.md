@@ -25,3 +25,13 @@ Professional cases identify which results are simulated. Academic cases credit t
 Run python3 -m http.server 8000 from this directory and open http://localhost:8000/. The pages use relative links, local images and local fonts. No build step, analytics or API key is required. Each source repository maintains its own dashboard.
 
 DM Mono, Fraunces and Inter are bundled under the SIL Open Font License. Notices and licence terms are included in [assets/type.css](assets/type.css).
+
+## Interface and credits
+
+The same URL serves mobile and desktop. The collection filters work with browser history. All eleven cases remain available without JavaScript. Small screens use portrait dashboard previews, and each preview links to the interactive analysis.
+
+The avatar comes from [SebGuo](https://github.com/SebGuo). Employer marks identify past roles and the UPF-BSM mark identifies the degree programme. This is an independent portfolio.
+
+- [MEXC](https://www.mexc.com/brand-guidelines) · [Coinweb](https://coinweb.io/) · [Yodo1](https://www.yodo1.com/en)
+- [Danish Chamber of Commerce in China, 2021 programme](https://dcbf.dk/sites/default/files/2021-05/2021_Q2_Non-Members_Webinars.pdf) · [Ecovis Beijing](https://ecovis-beijing.com/?page_id=2386)
+- [UPF Barcelona School of Management](https://www.bsm.upf.edu/en) · supplied school artwork
