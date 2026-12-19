@@ -18,6 +18,8 @@ Strategy & Operations · Product Operations · Business Analytics
 | [A05 · Size Assortment & Inventory Planning](https://sebguo.github.io/cases/a05/) | [Dashboard](https://sebguo.github.io/size-assortment-inventory-planning/) | [Code](https://github.com/SebGuo/size-assortment-inventory-planning) |
 | [A06 · Customer Retention & Churn Analytics](https://sebguo.github.io/cases/a06/) | [Dashboard](https://sebguo.github.io/customer-retention-analytics/) | [Code](https://github.com/SebGuo/customer-retention-analytics) |
 
+**Social Media** · [S01 · Independent Financial Media](https://sebguo.github.io/cases/s01/) covers personal finance and macroeconomics on Weibo and Zhihu.
+
 Professional cases identify which results are simulated. Academic cases credit team research separately from individual extensions. The site includes no customer records, course submissions or private contact lists.
 
 ## Local preview
@@ -28,7 +30,9 @@ DM Mono, Fraunces and Inter are bundled under the SIL Open Font License. Notices
 
 ## Interface and credits
 
-The same URL serves mobile and desktop. The collection filters work with browser history. All eleven cases remain available without JavaScript. Small screens use portrait dashboard previews, and each preview links to the interactive analysis.
+The same URL serves mobile and desktop. The collection filters work with browser history. All twelve projects remain available without JavaScript. Small screens use portrait dashboard previews, and each preview links to the interactive analysis.
+
+The homepage flow diagram groups [M01 simulated registrations](https://github.com/SebGuo/global-app-distribution-operations/blob/main/results/funnel.csv) by acquisition channel and registration route. The width of each band corresponds to the number of signups. Creators and Partners correspond to KOL and BD in the source data.
 
 The avatar comes from [SebGuo](https://github.com/SebGuo). Employer marks identify past roles and the UPF-BSM mark identifies the degree programme. This is an independent portfolio.
 

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 290" preserveAspectRatio="none" role="img" aria-labelledby="title description">
+<title id="title">UK signups by acquisition channel and registration route</title>
+<desc id="description">M01 simulation, July to December 2025. Of 12,023 signups, 6,378 came through the app, 3,966 through the website and 1,679 through other routes.</desc>
+<defs>
+<linearGradient id="App"><stop stop-color="#358cd0"/><stop offset="1" stop-color="#89dbff"/></linearGradient>
+<linearGradient id="Website"><stop stop-color="#138c87"/><stop offset="1" stop-color="#79e5c4"/></linearGradient>
+<linearGradient id="Other"><stop stop-color="#cc763f"/><stop offset="1" stop-color="#ffca8d"/></linearGradient>
+</defs>
+<rect x="0" y="0.00" width="3" height="43.78" rx="1" fill="#c6def2"/>
+<rect x="0" y="61.78" width="3" height="29.70" rx="1" fill="#c6def2"/>
+<rect x="0" y="109.48" width="3" height="25.30" rx="1" fill="#c6def2"/>
+<rect x="0" y="152.77" width="3" height="18.30" rx="1" fill="#c6def2"/>
+<rect x="0" y="189.07" width="3" height="29.34" rx="1" fill="#c6def2"/>
+<rect x="0" y="236.41" width="3" height="10.93" rx="1" fill="#c6def2"/>
+<rect x="0" y="265.34" width="3" height="24.66" rx="1" fill="#c6def2"/>
+<rect x="347" y="16.00" width="3" height="96.55" rx="1" fill="#89dbff"/>
+<rect x="347" y="150.55" width="3" height="60.04" rx="1" fill="#79e5c4"/>
+<rect x="347" y="248.58" width="3" height="25.42" rx="1" fill="#ffca8d"/>
+<g fill-opacity=".72" stroke="#07111d" stroke-width=".8" stroke-opacity=".72">
+<path fill="url(#Other)" d="M5 40.78 C164 40.78 186 248.58 345 248.58 v3.00 C186 251.58 164 43.78 5 43.78Z"><title>Paid social to Other · 198</title></path>
+<path fill="url(#Other)" d="M5 87.98 C164 87.98 186 251.58 345 251.58 v3.50 C186 255.08 164 91.48 5 91.48Z"><title>Creators to Other · 231</title></path>
+<path fill="url(#App)" d="M5 265.34 C164 265.34 186 106.54 345 106.54 v6.01 C186 112.55 164 271.35 5 271.35Z"><title>Partners to App · 397</title></path>
+<path fill="url(#App)" d="M5 236.41 C164 236.41 186 102.66 345 102.66 v3.88 C186 106.54 164 240.29 5 240.29Z"><title>Direct to App · 256</title></path>
+<path fill="url(#Other)" d="M5 131.61 C164 131.61 186 255.08 345 255.08 v3.16 C186 258.24 164 134.77 5 134.77Z"><title>Referrals to Other · 209</title></path>
+<path fill="url(#Website)" d="M5 31.33 C164 31.33 186 150.55 345 150.55 v9.45 C186 159.99 164 40.78 5 40.78Z"><title>Paid social to Website · 624</title></path>
+<path fill="url(#App)" d="M5 189.07 C164 189.07 186 90.89 345 90.89 v11.78 C186 102.66 164 200.85 5 200.85Z"><title>Paid search to App · 778</title></path>
+<path fill="url(#Other)" d="M5 170.21 C164 170.21 186 258.24 345 258.24 v0.86 C186 259.10 164 171.07 5 171.07Z"><title>Organic to Other · 57</title></path>
+<path fill="url(#Website)" d="M5 81.71 C164 81.71 186 159.99 345 159.99 v6.27 C186 166.26 164 87.98 5 87.98Z"><title>Creators to Website · 414</title></path>
+<path fill="url(#App)" d="M5 152.77 C164 152.77 186 82.85 345 82.85 v8.04 C186 90.89 164 160.81 5 160.81Z"><title>Organic to App · 531</title></path>
+<path fill="url(#Website)" d="M5 271.35 C164 271.35 186 204.57 345 204.57 v6.01 C186 210.58 164 277.36 5 277.36Z"><title>Partners to Website · 397</title></path>
+<path fill="url(#Other)" d="M5 216.84 C164 216.84 186 259.10 345 259.10 v1.57 C186 260.68 164 218.41 5 218.41Z"><title>Paid search to Other · 104</title></path>
+<path fill="url(#App)" d="M5 109.48 C164 109.48 186 67.27 345 67.27 v15.58 C186 82.85 164 125.05 5 125.05Z"><title>Referrals to App · 1,029</title></path>
+<path fill="url(#Website)" d="M5 240.29 C164 240.29 186 198.20 345 198.20 v6.37 C186 204.57 164 246.66 5 246.66Z"><title>Direct to Website · 421</title></path>
+<path fill="url(#Website)" d="M5 125.05 C164 125.05 186 166.26 345 166.26 v6.55 C186 172.82 164 131.61 5 131.61Z"><title>Referrals to Website · 433</title></path>
+<path fill="url(#Website)" d="M5 200.85 C164 200.85 186 182.22 345 182.22 v15.99 C186 198.20 164 216.84 5 216.84Z"><title>Paid search to Website · 1,056</title></path>
+<path fill="url(#Other)" d="M5 277.36 C164 277.36 186 261.36 345 261.36 v12.64 C186 274.00 164 290.00 5 290.00Z"><title>Partners to Other · 835</title></path>
+<path fill="url(#App)" d="M5 0.00 C164 0.00 186 16.00 345 16.00 v31.33 C186 47.33 164 31.33 5 31.33Z"><title>Paid social to App · 2,070</title></path>
+<path fill="url(#App)" d="M5 61.78 C164 61.78 186 47.33 345 47.33 v19.94 C186 67.27 164 81.71 5 81.71Z"><title>Creators to App · 1,317</title></path>
+<path fill="url(#Other)" d="M5 246.66 C164 246.66 186 260.68 345 260.68 v0.68 C186 261.36 164 247.34 5 247.34Z"><title>Direct to Other · 45</title></path>
+<path fill="url(#Website)" d="M5 160.81 C164 160.81 186 172.82 345 172.82 v9.40 C186 182.22 164 170.21 5 170.21Z"><title>Organic to Website · 621</title></path>
+</g>
+</svg>

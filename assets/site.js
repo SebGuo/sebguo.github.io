@@ -1,4 +1,4 @@
-// Leave both sections readable if scripts are disabled.
+// Leave all collections readable if scripts are disabled.
 const filters = document.querySelector('.filters');
 if (filters) {
   const groups = Array.from(document.querySelectorAll('.collection'));
@@ -9,11 +9,11 @@ if (filters) {
     for (const section of groups) section.hidden = view !== 'all' && section.id !== view;
     for (const button of buttons) button.setAttribute('aria-pressed',String(button.dataset.view === view));
     const total = document.querySelectorAll('.collection:not([hidden]) .card').length;
-    status.textContent = total + ' ' + (view === 'all' ? '' : view.toLowerCase() + ' ') + 'case studies shown';
+    status.textContent = total + (total === 1 ? ' project shown' : ' projects shown');
   }
   function followHash() {
     const view = location.hash.slice(1);
-    if (view === 'Academic' || view === 'Professional' || view === 'work') {
+    if (view === 'work' || groups.some(section => section.id === view)) {
       select(view === 'work' ? 'all' : view);
       work.scrollIntoView({block:'start',behavior:'instant'});
     }

@@ -7,8 +7,8 @@
 <meta property="og:type" content="website"><meta property="og:title" content="M01 · App Distribution &amp; Mobile Web Access | Sebastian Guo">
 <meta property="og:description" content="One UK download page, launched in 25 days. A separate mobile web route kept the service accessible without an installation."><meta property="og:image" content="https://sebguo.github.io/assets/m01.jpg">
 <meta name="theme-color" content="#070c14"><link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=2">
-<script src="../../assets/site.js" defer></script></head>
+<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=3">
+<script src="../../assets/site.js?v=3" defer></script></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="identity" href="../../" aria-label="Sebastian Guo home"><img src="../../assets/avatar.png" alt="" width="42" height="42"><span>Sebastian Guo</span></a>
@@ -26,7 +26,23 @@
  <section class="problem"><div class="label">Business question</div><h2>How could UK customers reach the right installation instructions when app availability varied by device and market?</h2><p>A link shared in a community post could circulate for weeks after the installation instructions changed. An iPhone owner and an Android owner following the same post could face different store options. Keeping every campaign post current would have left regional teams fixing the same problem repeatedly.</p></section>
  <aside class="snapshot"><div class="label">Simulated example</div><h2>Registrations by route</h2>
  <dl><div><dt>App</dt><dd>6,378</dd></div><div><dt>Website</dt><dd>3,966</dd></div><div><dt>Other</dt><dd>1,679</dd></div></dl><p>The app route accounts for 6,378 of 12,023 simulated registrations. Crediting all signups to the download page would include 5,645 from other routes.</p></aside>
- <section class="analysis"><h2>Analysis</h2><p>Mapped iOS and Android routes, checked links with regional teams and separated app, website and other signups in SQL. Reconciled 42 monthly channel groups in Python.</p><p class="tools">Product requirements · Wireframes · SQL · Python</p></section>
+ <section class="analysis"><h2>Analysis</h2><p>Mapped iOS and Android routes, checked links with regional teams and separated app, website and other signups in SQL. Reconciled 42 monthly channel groups in Python.</p><figure class="flow" id="signups" aria-label="UK signups by channel. The app accounted for 6,378 signups, the website for 3,966 and other routes for 1,679.">
+<span class="flow-head"><strong>12,023 UK signups</strong><span>Simulated data</span></span><span class="streams" aria-hidden="true">
+<span class="origin" style="top:7.55%">Paid social</span>
+<span class="origin" style="top:26.42%">Creators</span>
+<span class="origin" style="top:42.11%">Referrals</span>
+<span class="origin" style="top:55.84%">Organic</span>
+<span class="origin" style="top:70.26%">Paid search</span>
+<span class="origin" style="top:83.41%">Direct</span>
+<span class="origin" style="top:95.75%">Partners</span>
+<img src="../../assets/signup-flow.svg" width="350" height="290" alt="" fetchpriority="high">
+<span class="route" style="top:22.16%;--ink:#89dbff">App<strong>6,378</strong></span>
+<span class="route" style="top:62.26%;--ink:#79e5c4">Website<strong>3,966</strong></span>
+<span class="route" style="top:90.10%;--ink:#ffca8d">Other<strong>1,679</strong></span>
+</span>
+<figcaption>July–December 2025 · Each band shows how many people from one channel registered through each route. <a href="https://github.com/SebGuo/global-app-distribution-operations/blob/main/results/funnel.csv">Source data ↗</a></figcaption>
+</figure>
+<p class="tools">Product requirements · Wireframes · SQL · Python</p></section>
  <section class="decision"><h2>Decision</h2><p>Launched the shared download page in 25 days and supported its global rollout. Keep one destination for campaigns so regional teams can update instructions without replacing links already in circulation.</p><p>A shared destination let local teams update the instructions in one place. The next question was where a visitor dropped out. In the example data, about 48 of every 100 iOS download clicks lead to a matched first open, compared with 57 on Android. Check whether tracking survives the store handoff before rewriting the guide.</p></section>
  <section class="scope"><h2>Evidence &amp; limits</h2><p>The 25 days cover the initial download page. The public funnel uses synthetic records at the scale of the UK cohort shared with M02. Website signups cannot identify home-screen shortcuts.</p></section>
  </div>
@@ -34,7 +50,7 @@
  <div class="actions"><a class="primary" href="https://sebguo.github.io/global-app-distribution-operations/">Open dashboard ↗</a><a class="ghost" href="https://github.com/SebGuo/global-app-distribution-operations">Source code ↗</a></div></div>
  <a class="screen" href="https://sebguo.github.io/global-app-distribution-operations/" aria-label="Explore M01 dashboard"><picture>
  <source media="(max-width:720px)" srcset="../../assets/mobile/m01.jpg"><img src="../../assets/m01.jpg" alt="M01 dashboard preview" loading="lazy"></picture></a>
- </section><nav class="wrap flip" aria-label="Browse cases"><a href="../a06/"><span>← A06</span> <span>Customer analytics</span></a><a href="../m02/"><span>M02 →</span> <span>Growth strategy</span></a></nav></div></main>
+ </section><nav class="wrap flip" aria-label="Browse cases"><a href="../s01/"><span>← S01</span> <span>Financial media</span></a><a href="../m02/"><span>M02 →</span> <span>Growth strategy</span></a></nav></div></main>
 <footer id="contact"><div class="wrap"><div class="contactrow">
 <div><div class="label">Contact</div><h2>Sebastian Guo</h2><p>Barcelona, Spain</p></div>
 <div class="emails"><span>Primary email</span><a href="mailto:sebastianguoxy@gmail.com">sebastianguoxy@gmail.com ↗</a>
