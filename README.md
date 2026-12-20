@@ -32,7 +32,7 @@ DM Mono, Fraunces and Inter are bundled under the SIL Open Font License. Notices
 
 The same URL serves mobile and desktop. The collection filters work with browser history. All twelve projects remain available without JavaScript. Small screens use portrait dashboard previews, and each preview links to the interactive analysis.
 
-The homepage flow diagram groups [M01 simulated registrations](https://github.com/SebGuo/global-app-distribution-operations/blob/main/results/funnel.csv) by acquisition channel and registration route. The width of each band corresponds to the number of signups. Creators and Partners correspond to KOL and BD in the source data.
+The Barcelona illustration on the homepage was created for this portfolio. The flow diagram in [M01](https://sebguo.github.io/cases/m01/#signups) groups [M01 simulated registrations](https://github.com/SebGuo/global-app-distribution-operations/blob/main/results/funnel.csv) by acquisition channel and registration route. The width of each band corresponds to the number of signups. Creators and Partners correspond to KOL and BD in the source data.
 
 The avatar comes from [SebGuo](https://github.com/SebGuo). Employer marks identify past roles and the UPF-BSM mark identifies the degree programme. This is an independent portfolio.
 
