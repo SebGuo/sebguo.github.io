@@ -106,7 +106,8 @@ figure.flow{max-width:590px;margin:26px 0 22px;scroll-margin-top:24px;padding-to
 .brand.upf{--mark-width:121px;--mobile-width:108px}
 .brand.cueb{--mark-width:52px;--mobile-width:46px}
 .brand.cbs{--mark-width:80px;--mobile-width:71px}
-.groupintro .brand.upf img,.author .brand.upf img,.brand.dccc img{filter:brightness(0) invert(1)}
+.groupintro .brand.upf img,.author .brand.upf img{filter:brightness(0) invert(1)}
+.brand.dccc img{filter:drop-shadow(0 0 .65px #fff) drop-shadow(0 0 .7px #cbd9eab8)}
 /* The Beijing and CBS assets are white silhouettes. Keep their intrinsic dimensions. */
 @supports (mask-image:linear-gradient(black,black)) or (-webkit-mask-image:linear-gradient(black,black)){
  .jobcap .ecovis{--art:url("brands/ecovis.png");--ink:linear-gradient(to right,#cc1432 28%,#838391 28%)}
@@ -144,7 +145,20 @@ figure.flow{max-width:590px;margin:26px 0 22px;scroll-margin-top:24px;padding-to
 .job:first-child{border-top:none;padding-top:0}
 .jobcap{display:flex;flex-direction:column;align-items:center;gap:8px}
 .jobcap .brand{min-height:54px}
-.job .period{color:#a5bdd6;letter-spacing:0}
+.job .period{color:#a5bdd6;letter-spacing:0;white-space:nowrap}
+.mexc-roles{display:grid;grid-template-columns:1.13fr 1fr;column-gap:32px;margin-top:8px}
+.mexc-roles section{position:relative;display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start}
+.mexc-roles section+section::before{content:"";position:absolute;inset:3px auto 2px -16px;width:1px;background:var(--line)}
+.mexc-roles h4{font-size:14px;line-height:1.6;font-weight:500;letter-spacing:0;color:#a6e2fc;text-wrap:pretty}
+.mexc-roles .period{margin-top:3px}
+@media(max-width:559px){
+ .mexc-roles{display:flex;flex-direction:column;gap:17px}
+ .mexc-roles section{display:flex;flex-direction:column}
+ .mexc-roles section+section::before{display:none}
+}
+@media(max-width:359px){
+ .jobcap .brand.dccc{--mobile-width:136px}
+}
 .job h3{font-size:22px;line-height:1.3}
 .job strong{font-weight:400;font-size:14px;color:#a6e2fc;display:block;margin-top:5px}
 .job p{margin-top:8px}
