@@ -106,7 +106,19 @@ figure.flow{max-width:590px;margin:26px 0 22px;scroll-margin-top:24px;padding-to
 .brand.upf{--mark-width:121px;--mobile-width:108px}
 .brand.cueb{--mark-width:52px;--mobile-width:46px}
 .brand.cbs{--mark-width:80px;--mobile-width:71px}
-.brand.upf img,.brand.dccc img,.brand.cueb img{filter:brightness(0) invert(1)}
+.groupintro .brand.upf img,.author .brand.upf img,.brand.dccc img{filter:brightness(0) invert(1)}
+/* The Beijing and CBS assets are white silhouettes. Keep their intrinsic dimensions. */
+@supports (mask-image:linear-gradient(black,black)) or (-webkit-mask-image:linear-gradient(black,black)){
+ .jobcap .ecovis{--art:url("brands/ecovis.png");--ink:linear-gradient(to right,#cc1432 28%,#838391 28%)}
+ .jobcap .cbs{--art:url("brands/cbs.svg");--ink:#4967aa}
+ .jobcap :is(.ecovis,.cbs){position:relative}
+ .jobcap :is(.ecovis,.cbs)::before{
+  content:"";position:absolute;inset:0;background:var(--ink);
+  -webkit-mask:var(--art) center / 100% auto no-repeat;
+  mask:var(--art) center / 100% auto no-repeat
+ }
+ .jobcap :is(.ecovis,.cbs) img{opacity:0}
+}
 .groupintro h3{margin-top:6px;line-height:1.2}
 .groupintro p,.job p,.aboutcopy p,.author p{font-size:15px}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
