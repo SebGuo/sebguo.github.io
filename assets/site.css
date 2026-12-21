@@ -607,3 +607,19 @@ footer{padding-bottom:env(safe-area-inset-bottom,0px)}
  .tile .illustration{max-height:73%;bottom:6%;right:3%}
  .corner{top:8px;right:16px}
 }
+@media(min-width:1001px){
+ .highlights .tile .illustration{aspect-ratio:.94;width:auto;height:73%;max-width:32%}
+ .highlights .tint3 .illustration{aspect-ratio:.90}
+}
+/* Keep longer capability headings clear of the illustrations. */
+.highlights .tile .label{display:block;max-width:calc(100% - 24px);text-wrap:balance;font-size:clamp(10px,.82vw,11.5px);line-height:1.35;letter-spacing:.035em}
+.highlights .tile p{line-height:1.45}
+@media(min-width:721px) and (max-width:1100px){
+ .highlights .tile .label{min-height:2.7em;max-width:calc(100% - 26px)}
+ .highlights .tile .illustration{max-height:62%;bottom:6%}
+}
+@media(max-width:720px){
+ .highlights .tile .label{max-width:100%;font-size:clamp(10px,2.52vw,11px);letter-spacing:.03em}
+ .highlights .tile{padding-block:14px}
+ .highlights .tile strong{margin-top:5px}
+}
