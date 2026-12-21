@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>A04 · Pricing Strategy &amp; Predictive Analytics | Sebastian Guo</title>
 <meta name="description" content="A 50% price-gap rule fits a 600-listing review queue and leaves 28 places for quality checks."><meta name="author" content="Sebastian Guo">
@@ -7,34 +7,41 @@
 <meta property="og:type" content="website"><meta property="og:title" content="A04 · Pricing Strategy &amp; Predictive Analytics | Sebastian Guo">
 <meta property="og:description" content="A 50% price-gap rule fits a 600-listing review queue and leaves 28 places for quality checks."><meta property="og:image" content="https://sebguo.github.io/assets/a04.png">
 <meta name="theme-color" content="#070c14"><link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=6">
-<script src="../../assets/site.js?v=3" defer></script></head>
+<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=10">
+<script src="../../assets/site.js?v=5" defer></script></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="identity" href="../../" aria-label="Sebastian Guo home"><img src="../../assets/avatar.png" alt="" width="42" height="42"><span>Sebastian Guo</span></a>
-<nav aria-label="Main"><a href="../../#work">Work</a><a href="../../#about"><span class="wide">Experience</span><span class="mini">About</span></a><a href="#contact">Contact</a><a class="social" href="https://github.com/SebGuo">GitHub ↗</a></nav></div></header>
-<main id="main"><div class="detail tint9"><section class="casehead"><div class="wrap caseinner">
- <a class="back" href="../../#Academic">← Academic projects</a>
- <div class="topline"><span class="num">A04</span><span>Course project · Decision model</span></div>
+<button class="navtoggle" hidden aria-controls="primary-nav" aria-expanded="false" type="button">Menu <span aria-hidden="true"></span></button>
+<nav id="primary-nav" aria-label="Main"><a href="../../#about">Experience</a><a href="../../#projects">Projects</a><a href="../../#education">Education</a><a href="#contact">Contact</a>
+<a class="network" href="https://www.linkedin.com/in/sebastian-guo/">LinkedIn ↗</a><a class="source" href="https://github.com/SebGuo">GitHub ↗</a></nav>
+<a class="cvlink" href="../../cv/">View CV</a>
+</div></header>
+<main id="main"><div class="detail tint9">
+<section class="casehead"><div class="wrap caseinner">
+ <a class="back" href="../../#Academic">← UPF projects</a>
+ <div class="topline"><span class="num">A04</span><span>UPF · Course project · Decision model</span></div>
  <h1>Pricing Strategy &amp; Predictive Analytics</h1>
  <p class="take">A 50% price-gap rule fits a 600-listing review queue and leaves 28 places for quality checks.</p>
- <div class="actions"><a class="primary" href="https://sebguo.github.io/rental-pricing-analytics/">Open dashboard ↗</a><a class="ghost" href="https://github.com/SebGuo/rental-pricing-analytics">View code ↗</a></div>
- </div></section>
- <div class="wrap readgrid">
- <div class="author"><span class="brand upf"><img alt="" src="../../assets/brands/upf.png" loading="lazy"></span><div><b>Sebastian Guo · UPF Barcelona School of Management</b><p>MSc in Management · Business Analytics · 2026</p></div></div>
- <section class="contribution"><h2>Contribution</h2><p>Adapted a UPF predictive pricing exercise into a review queue. Documented model performance and compared the workload across neighbourhoods and property types.</p></section>
- <section class="problem"><div class="label">Business question</div><h2>Which Barcelona rental listings should receive attention when the review team can check only 600 prices?</h2><p>A predicted nightly rate can help a reviewer spot an unusual listing, but a large difference may reflect local demand or an amenity the model cannot see. Setting a threshold without considering staffing would create a backlog before the team could investigate the first batch.</p></section>
- <aside class="snapshot"><div class="label">Model results</div><h2>Review queue by price gap</h2>
+ <div class="read-links"><a href="https://sebguo.github.io/rental-pricing-analytics/">Open dashboard ↗</a><a href="#analysis">How it works ↓</a></div></div></section>
+<div class="wrap readgrid">
+<div class="author"><span class="brand upf"><img alt="" src="../../assets/brands/upf.png" loading="lazy"></span><div><b>Sebastian Guo · UPF Barcelona School of Management</b><p>MSc in Management · Business Analytics · 2026</p></div></div>
+<section class="contribution"><h2>Coursework and contribution</h2><p>Adapted a UPF predictive pricing exercise into a review queue. Documented model performance and compared the workload across neighbourhoods and property types.</p></section>
+<section class="decision"><h2>Recommendation</h2><p>Start with a 50% gap. It produces 572 reviews, leaving room to sample smaller deviations. A 30% threshold would flag 1,372 listings, more than double the available capacity.</p><p>Use the remaining 28 slots to sample smaller gaps. Record how often a reviewer finds a genuine issue in each group. The resulting correction rate gives the team a reason to widen the queue or tighten it next week.</p></section>
+<aside class="snapshot"><div class="label">Model results</div><h2>Review queue by price gap</h2>
  <dl><div><dt>20% gap</dt><dd>2,191</dd></div><div><dt>30% gap</dt><dd>1,372</dd></div><div><dt>50% gap</dt><dd>572</dd></div></dl><p>Counts refer to the same set of 4,796 priced listings. The thresholds overlap. The model does not observe the price a guest ultimately paid.</p></aside>
- <section class="analysis"><h2>Analysis</h2><p>Benchmarked nightly asking prices with XGBoost using 4,796 priced listings. Tested how well the model transfers across neighbourhoods and used SQL to compare flagging thresholds.</p><p class="tools">XGBoost · Cross-validation · SQL · Review planning</p></section>
- <section class="decision"><h2>Decision</h2><p>Start with a 50% gap. It produces 572 reviews, leaving room to sample smaller deviations. A 30% threshold would flag 1,372 listings, more than double the available capacity.</p><p>Use the remaining 28 slots to sample smaller gaps. Record how often a reviewer finds a genuine issue in each group. The resulting correction rate gives the team a reason to widen the queue or tighten it next week.</p></section>
- <section class="scope"><h2>Evidence &amp; limits</h2><p>The 600-review limit is illustrative. An unusual asking price warrants a check. It cannot establish an error or the price a guest would pay.</p></section>
- </div>
- <section class="wrap demo"><div class="help"><div class="label">Interactive dashboard</div><h2>Try the analysis</h2><p>In Price review, move from a 30% to a 50% gap. Check Areas for local concentrations and Validation for performance in neighbourhoods excluded from training.</p>
+<section class="problem"><div class="label">Business question</div><h2>Which Barcelona rental listings should receive attention when the review team can check only 600 prices?</h2><p>A predicted nightly rate can help a reviewer spot an unusual listing, but a large difference may reflect local demand or an amenity the model cannot see. Setting a threshold without considering staffing would create a backlog before the team could investigate the first batch.</p></section>
+<section class="analysis" id="analysis"><h2>Independent analysis</h2><p>Benchmarked nightly asking prices with XGBoost using 4,796 priced listings across 62 neighbourhoods. Tested how well the model transfers to other neighbourhoods and compared review thresholds in SQL.</p><p class="tools">XGBoost · Cross-validation · SQL · Review planning</p></section>
+<section class="scope"><h2>Evidence &amp; limits</h2><p>The 600-review limit is illustrative. An unusual asking price warrants a check. It cannot establish an error or the price a guest would pay.</p></section>
+</div>
+<section class="wrap demo"><div class="help"><div class="label">Interactive dashboard</div><h2>Try the analysis</h2><p>In Price review, move from a 30% to a 50% gap. Check Areas for local concentrations and Validation for performance in neighbourhoods excluded from training.</p>
  <div class="actions"><a class="primary" href="https://sebguo.github.io/rental-pricing-analytics/">Open dashboard ↗</a><a class="ghost" href="https://github.com/SebGuo/rental-pricing-analytics">Source code ↗</a></div></div>
  <a class="screen" href="https://sebguo.github.io/rental-pricing-analytics/" aria-label="Explore A04 dashboard"><picture>
  <source media="(max-width:720px)" srcset="../../assets/mobile/a04.jpg"><img src="../../assets/a04.png" alt="A04 dashboard preview" loading="lazy"></picture></a>
- </section><nav class="wrap flip" aria-label="Browse cases"><a href="../a03/"><span>← A03</span> <span>Business planning</span></a><a href="../a05/"><span>A05 →</span> <span>Inventory planning</span></a></nav></div></main>
+ </section>
+<nav class="wrap flip" aria-label="Browse cases">
+<a href="../a03/" rel="prev"><span>← A03</span><span>BlockBuddy</span></a>
+<a href="../m05/" rel="next"><span>M05 →</span><span>Campaign planning</span></a></nav></div></main>
 <footer id="contact"><div class="wrap"><div class="contactrow">
 <div><div class="label">Contact</div><h2>Sebastian Guo</h2><p>Barcelona, Spain</p></div>
 <div class="emails"><span>Primary email</span><a href="mailto:sebastianguoxy@gmail.com">sebastianguoxy@gmail.com ↗</a>

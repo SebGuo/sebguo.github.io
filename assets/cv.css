@@ -1,0 +1,47 @@
+*{box-sizing:border-box}
+body{margin:0 auto 54px;width:min(92%,918px);background:#080e17;color:#c5d5e5;font:16px/1.53 Inter,sans-serif}
+nav,.row,.contacts{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+nav{align-items:center;padding:20px 0}
+a,button{color:#86e3ff;font-weight:600;text-decoration:none}
+a:hover{text-decoration:underline}
+button{color:#061526;border:none;border-radius:8px;font:inherit;font-weight:650;font-size:14px;background:#a0eaff;cursor:pointer;padding:12px 18px}
+main{border:1px solid #2b3d51;border-radius:20px;background:linear-gradient(140deg,#142338,#0d1622 40%);padding:clamp(22px,5vw,57px)}
+h1,h2,h3,p,ul{margin:0}
+h1,h3{color:#f4f9ff}
+h1{font-size:clamp(35px,5vw,58px);letter-spacing:-.06em;line-height:1.04}
+.focus{font-size:clamp(17px,2.1vw,22px);font-weight:550;letter-spacing:-.03em;color:#e3f1ff;margin:10px 0}
+.focus span{color:#6bcefc}
+.contacts{justify-content:flex-start;gap:6px 20px;flex-wrap:wrap;font-size:14px}
+.intro{margin-top:19px}
+h2{font:500 14px/1.4 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.085em;color:#89e1ff;border-bottom:1px solid #3c5269;margin:32px 0 16px;padding-bottom:7px}
+h3{font-size:18px;letter-spacing:-.025em;line-height:1.36}
+h3 span{color:#bbd4ed;font-weight:500;display:inline-block;font-size:16px;margin-left:6px}
+time{font-size:14px;white-space:nowrap;color:#acc3d8}
+article+article{margin-top:18px}
+.row+p,p+p,ul{margin-top:6px}
+ul{padding-left:1.1em}
+li+li{margin-top:5px}
+@media screen and (max-width:740px){
+ body{font-size:15px;width:89%}main{border:0;background:none;padding:18px 0}
+ .row{flex-direction:column;gap:3px}h3 span{display:block;margin-left:0;margin-top:3px}
+ .contacts{margin:16px 0 10px}.contacts span{width:100%}time{font-size:13px}
+}
+@page{size:A4;margin:11mm 14mm}
+@media print{
+ nav{display:none}
+ body,main{background:white;color:#1b2d42;width:auto;border:0;padding:0;margin:0;font:9.6pt/1.31 Inter,Arial,sans-serif}
+ h1,h3{color:#0a1c30}
+ h1{font-size:26pt}
+ .focus{font-size:12pt;color:#1c3e59;margin:4pt 0}
+ .contacts{font-size:9pt;gap:12pt}
+ a,.focus span{color:#005a79}
+ .intro{margin-top:7pt}
+ h2{color:#005671;font:700 9pt/1.22 Inter,sans-serif;letter-spacing:.07em;margin:10pt 0 5pt;padding-bottom:3pt;border-color:#94afbc}
+ h3{font-size:10pt;letter-spacing:-.01em}
+ h3 span{color:#29465d;font-size:9.5pt;margin-left:4pt}
+ time{font-size:9pt;color:#284358}
+ article+article{margin-top:5pt}
+ .row+p,p+p,ul{margin-top:2pt}
+ li+li{margin-top:2pt}
+ article{break-inside:avoid}
+}

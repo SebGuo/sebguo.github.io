@@ -1,40 +1,47 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>A06 · Customer Retention &amp; Churn Analytics | Sebastian Guo</title>
-<meta name="description" content="The highest-risk fifth contains nearly half the recorded churn. A pilot must still show whether contact changes outcomes."><meta name="author" content="Sebastian Guo">
+<meta name="description" content="The model identified 49.7% of churn in the highest-risk 20% of the test set. A controlled pilot would show whether an offer changes that outcome."><meta name="author" content="Sebastian Guo">
 <link rel="canonical" href="https://sebguo.github.io/cases/a06/"><meta property="og:url" content="https://sebguo.github.io/cases/a06/">
 <meta property="og:type" content="website"><meta property="og:title" content="A06 · Customer Retention &amp; Churn Analytics | Sebastian Guo">
-<meta property="og:description" content="The highest-risk fifth contains nearly half the recorded churn. A pilot must still show whether contact changes outcomes."><meta property="og:image" content="https://sebguo.github.io/assets/a06.png">
+<meta property="og:description" content="The model identified 49.7% of churn in the highest-risk 20% of the test set. A controlled pilot would show whether an offer changes that outcome."><meta property="og:image" content="https://sebguo.github.io/assets/a06.png">
 <meta name="theme-color" content="#070c14"><link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=6">
-<script src="../../assets/site.js?v=3" defer></script></head>
+<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=10">
+<script src="../../assets/site.js?v=5" defer></script></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="identity" href="../../" aria-label="Sebastian Guo home"><img src="../../assets/avatar.png" alt="" width="42" height="42"><span>Sebastian Guo</span></a>
-<nav aria-label="Main"><a href="../../#work">Work</a><a href="../../#about"><span class="wide">Experience</span><span class="mini">About</span></a><a href="#contact">Contact</a><a class="social" href="https://github.com/SebGuo">GitHub ↗</a></nav></div></header>
-<main id="main"><div class="detail tint11"><section class="casehead"><div class="wrap caseinner">
- <a class="back" href="../../#Academic">← Academic projects</a>
- <div class="topline"><span class="num">A06</span><span>Course labs · Pilot design</span></div>
+<button class="navtoggle" hidden aria-controls="primary-nav" aria-expanded="false" type="button">Menu <span aria-hidden="true"></span></button>
+<nav id="primary-nav" aria-label="Main"><a href="../../#about">Experience</a><a href="../../#projects">Projects</a><a href="../../#education">Education</a><a href="#contact">Contact</a>
+<a class="network" href="https://www.linkedin.com/in/sebastian-guo/">LinkedIn ↗</a><a class="source" href="https://github.com/SebGuo">GitHub ↗</a></nav>
+<a class="cvlink" href="../../cv/">View CV</a>
+</div></header>
+<main id="main"><div class="detail tint11">
+<section class="casehead"><div class="wrap caseinner">
+ <a class="back" href="../../#Academic">← UPF projects</a>
+ <div class="topline"><span class="num">A06</span><span>UPF · Course labs · Pilot design</span></div>
  <h1>Customer Retention &amp; Churn Analytics</h1>
- <p class="take">The highest-risk fifth contains nearly half the recorded churn. A pilot must still show whether contact changes outcomes.</p>
- <div class="actions"><a class="primary" href="https://sebguo.github.io/customer-retention-analytics/">Open dashboard ↗</a><a class="ghost" href="https://github.com/SebGuo/customer-retention-analytics">View code ↗</a></div>
- </div></section>
- <div class="wrap readgrid">
- <div class="author"><span class="brand upf"><img alt="" src="../../assets/brands/upf.png" loading="lazy"></span><div><b>Sebastian Guo · UPF Barcelona School of Management</b><p>MSc in Management · Business Analytics · 2026</p></div></div>
- <section class="contribution"><h2>Contribution</h2><p>Extended UPF telecom churn modelling into an outreach and pilot plan. Connected model ranking to contact capacity, break-even economics and sample size.</p></section>
- <section class="problem"><div class="label">Business question</div><h2>If a retention team can contact one customer in five, how much churn can it identify and how should it test an offer?</h2><p>The team can reach only one in five customers. A risk ranking helps choose whom to contact. A second question determines whether to pay for the campaign. How many customers would stay because of the intervention?</p></section>
- <aside class="snapshot"><div class="label">Model results</div><h2>Top fifth of the test set</h2>
+ <p class="take">The model identified 49.7% of churn in the highest-risk 20% of the test set. A controlled pilot would show whether an offer changes that outcome.</p>
+ <div class="read-links"><a href="https://sebguo.github.io/customer-retention-analytics/">Open dashboard ↗</a><a href="#analysis">How it works ↓</a></div></div></section>
+<div class="wrap readgrid">
+<div class="author"><span class="brand upf"><img alt="" src="../../assets/brands/upf.png" loading="lazy"></span><div><b>Sebastian Guo · UPF Barcelona School of Management</b><p>MSc in Management · Business Analytics · 2026</p></div></div>
+<section class="contribution"><h2>Coursework and contribution</h2><p>Built a logistic regression model for telecom churn in a UPF lab. Extended the work independently to estimate contact capacity, break-even costs and pilot sample size.</p></section>
+<section class="decision"><h2>Recommendation</h2><p>The highest-risk fifth captured 186 of 374 churn events, or 49.7%. Randomise outreach in a fresh high-risk group and compare retained margin against a holdout before expanding.</p><p>At €4 per contact and €100 contribution per additional customer retained, the campaign must reduce churn by four percentage points to break even. A pilot designed to detect a 10% relative reduction at the observed baseline needs about 844 accounts per group, so recruitment must extend beyond this test sample.</p></section>
+<aside class="snapshot"><div class="label">Model results</div><h2>Top fifth of the test set</h2>
  <dl><div><dt>Accounts selected</dt><dd>282</dd></div><div><dt>Observed churn events</dt><dd>186</dd></div><div><dt>Expected at random</dt><dd>≈75</dd></div></dl><p>The 186 events represent 49.7% of the 374 recorded churn events in the test set. Only a controlled experiment can estimate how many losses outreach prevents.</p></aside>
- <section class="analysis"><h2>Analysis</h2><p>Used 7,043 accounts with 1,409 held out for testing. Compared 20 targeting levels and 900 economic scenarios. Measured the share of observed losses in each risk band.</p><p class="tools">Logistic regression · Pilot design · Python · SQL</p></section>
- <section class="decision"><h2>Decision</h2><p>The highest-risk fifth captured 186 of 374 churn events, or 49.7%. Randomise outreach in a fresh high-risk group and compare retained margin against a holdout before expanding.</p><p>At €4 per contact and €100 contribution per additional customer retained, the campaign must reduce churn by four percentage points to break even. A pilot designed to detect a 10% relative reduction at the observed baseline needs about 844 accounts per group, so recruitment must extend beyond this test sample.</p></section>
- <section class="scope"><h2>Evidence &amp; limits</h2><p>The data contain no treatment assignments. A churn score predicts risk and cannot identify who would stay because of an offer.</p></section>
- </div>
- <section class="wrap demo"><div class="help"><div class="label">Interactive dashboard</div><h2>Try the analysis</h2><p>Choose a 20% outreach pool in Risk ranking. Open Pilot value and compare the benefit needed to cover contact costs. Review Validation before using the scores to set a budget.</p>
+<section class="problem"><div class="label">Business question</div><h2>If a retention team can contact one customer in five, how much churn can it identify and how should it test an offer?</h2><p>A risk score can prioritise customers for contact. The decision to fund a campaign also depends on how many of those customers would stay because of the offer.</p></section>
+<section class="analysis" id="analysis"><h2>Independent analysis</h2><p>The lab model used 7,043 accounts, with 1,409 held out for testing, and achieved a ROC AUC of 0.842. The independent analysis compared 20 targeting levels and 900 simulated financial scenarios.</p><p class="tools">Logistic regression · Pilot design · Python · SQL</p></section>
+<section class="scope"><h2>Evidence &amp; limits</h2><p>The data contain no treatment assignments. A churn score predicts risk and cannot identify who would stay because of an offer.</p></section>
+</div>
+<section class="wrap demo"><div class="help"><div class="label">Interactive dashboard</div><h2>Try the analysis</h2><p>Choose a 20% outreach pool in Risk ranking. Open Pilot value and compare the benefit needed to cover contact costs. Review Validation before using the scores to set a budget.</p>
  <div class="actions"><a class="primary" href="https://sebguo.github.io/customer-retention-analytics/">Open dashboard ↗</a><a class="ghost" href="https://github.com/SebGuo/customer-retention-analytics">Source code ↗</a></div></div>
  <a class="screen" href="https://sebguo.github.io/customer-retention-analytics/" aria-label="Explore A06 dashboard"><picture>
  <source media="(max-width:720px)" srcset="../../assets/mobile/a06.jpg"><img src="../../assets/a06.png" alt="A06 dashboard preview" loading="lazy"></picture></a>
- </section><nav class="wrap flip" aria-label="Browse cases"><a href="../a05/"><span>← A05</span> <span>Inventory planning</span></a><a href="../s01/"><span>S01 →</span> <span>Financial media</span></a></nav></div></main>
+ </section>
+<nav class="wrap flip" aria-label="Browse cases">
+<a href="../a02/" rel="prev"><span>← A02</span><span>Resource optimisation</span></a>
+<a href="../a03/" rel="next"><span>A03 →</span><span>BlockBuddy</span></a></nav></div></main>
 <footer id="contact"><div class="wrap"><div class="contactrow">
 <div><div class="label">Contact</div><h2>Sebastian Guo</h2><p>Barcelona, Spain</p></div>
 <div class="emails"><span>Primary email</span><a href="mailto:sebastianguoxy@gmail.com">sebastianguoxy@gmail.com ↗</a>

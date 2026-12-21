@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>A05 · Size Assortment &amp; Inventory Planning | Sebastian Guo</title>
 <meta name="description" content="Four sizes give the lowest expected cost at the planned volume. The largest size carries most of the shortage risk."><meta name="author" content="Sebastian Guo">
@@ -7,34 +7,41 @@
 <meta property="og:type" content="website"><meta property="og:title" content="A05 · Size Assortment &amp; Inventory Planning | Sebastian Guo">
 <meta property="og:description" content="Four sizes give the lowest expected cost at the planned volume. The largest size carries most of the shortage risk."><meta property="og:image" content="https://sebguo.github.io/assets/a05.png">
 <meta name="theme-color" content="#070c14"><link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=6">
-<script src="../../assets/site.js?v=3" defer></script></head>
+<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=10">
+<script src="../../assets/site.js?v=5" defer></script></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="identity" href="../../" aria-label="Sebastian Guo home"><img src="../../assets/avatar.png" alt="" width="42" height="42"><span>Sebastian Guo</span></a>
-<nav aria-label="Main"><a href="../../#work">Work</a><a href="../../#about"><span class="wide">Experience</span><span class="mini">About</span></a><a href="#contact">Contact</a><a class="social" href="https://github.com/SebGuo">GitHub ↗</a></nav></div></header>
-<main id="main"><div class="detail tint10"><section class="casehead"><div class="wrap caseinner">
- <a class="back" href="../../#Academic">← Academic projects</a>
- <div class="topline"><span class="num">A05</span><span>Course lab · Purchasing simulation</span></div>
+<button class="navtoggle" hidden aria-controls="primary-nav" aria-expanded="false" type="button">Menu <span aria-hidden="true"></span></button>
+<nav id="primary-nav" aria-label="Main"><a href="../../#about">Experience</a><a href="../../#projects">Projects</a><a href="../../#education">Education</a><a href="#contact">Contact</a>
+<a class="network" href="https://www.linkedin.com/in/sebastian-guo/">LinkedIn ↗</a><a class="source" href="https://github.com/SebGuo">GitHub ↗</a></nav>
+<a class="cvlink" href="../../cv/">View CV</a>
+</div></header>
+<main id="main"><div class="detail tint10">
+<section class="casehead"><div class="wrap caseinner">
+ <a class="back" href="../../#Academic">← UPF projects</a>
+ <div class="topline"><span class="num">A05</span><span>UPF · Course lab · Purchasing simulation</span></div>
  <h1>Size Assortment &amp; Inventory Planning</h1>
  <p class="take">Four sizes give the lowest expected cost at the planned volume. The largest size carries most of the shortage risk.</p>
- <div class="actions"><a class="primary" href="https://sebguo.github.io/size-assortment-inventory-planning/">Open dashboard ↗</a><a class="ghost" href="https://github.com/SebGuo/size-assortment-inventory-planning">View code ↗</a></div>
- </div></section>
- <div class="wrap readgrid">
- <div class="author"><span class="brand upf"><img alt="" src="../../assets/brands/upf.png" loading="lazy"></span><div><b>Sebastian Guo · UPF Barcelona School of Management</b><p>MSc in Management · Business Analytics · 2026</p></div></div>
- <section class="contribution"><h2>Contribution</h2><p>Extended a UPF clustering lab into a purchase plan. Linked size groups to order quantities, pack sizes and the costs of exceptions and excess inventory.</p></section>
- <section class="problem"><div class="label">Business question</div><h2>When does adding another size improve fit enough to cover setup costs and inventory risk?</h2><p>A wider size range can improve fit while adding setup work and leaving more stock in the wrong sizes. The buying team needs an order it can actually place, in complete packs, before deciding whether another size is worth the cost.</p></section>
- <aside class="snapshot"><div class="label">Model results</div><h2>Pilot buy in waist order</h2>
+ <div class="read-links"><a href="https://sebguo.github.io/size-assortment-inventory-planning/">Open dashboard ↗</a><a href="#analysis">How it works ↓</a></div></div></section>
+<div class="wrap readgrid">
+<div class="author"><span class="brand upf"><img alt="" src="../../assets/brands/upf.png" loading="lazy"></span><div><b>Sebastian Guo · UPF Barcelona School of Management</b><p>MSc in Management · Business Analytics · 2026</p></div></div>
+<section class="contribution"><h2>Coursework and contribution</h2><p>Extended a UPF clustering lab into a purchase plan. Linked size groups to order quantities, pack sizes and the costs of exceptions and excess inventory.</p></section>
+<section class="decision"><h2>Recommendation</h2><p>Pilot four sizes. In ascending waist order, buy 500, 550, 550 and 400 units under the base assumptions. Revisit the range if setup costs fall, since seven sizes become cheaper at €200 per size.</p><p>A fifth size reduces the share outside fit tolerances from 64.26% to 60.59%, but raises expected cost by €305.74. With four sizes, the largest band accounts for about 46 of the 54 expected unfilled requests. Validate demand there first.</p></section>
+<aside class="snapshot"><div class="label">Model results</div><h2>Pilot buy in waist order</h2>
  <dl><div><dt>Size 1</dt><dd>500</dd></div><div><dt>Size 2</dt><dd>550</dd></div><div><dt>Size 3</dt><dd>550</dd></div><div><dt>Size 4</dt><dd>400</dd></div></dl><p>Forty packs of 50 units fill the 2,000-unit order. The proposed mix covers 97.30% of modelled requests compared with 96.17% for equal packs.</p></aside>
- <section class="analysis"><h2>Analysis</h2><p>Clustered 4,082 observations into three to seven size bands. Compared 360 planning cases and allocated a 2,000-unit order in packs of 50.</p><p class="tools">K-means · Inventory allocation · Python · SQL</p></section>
- <section class="decision"><h2>Decision</h2><p>Pilot four sizes. In ascending waist order, buy 500, 550, 550 and 400 units under the base assumptions. Revisit the range if setup costs fall, since seven sizes become cheaper at €200 per size.</p><p>A fifth size reduces the share outside fit tolerances from 64.26% to 60.59%, but raises expected cost by €305.74. With four sizes, the largest band accounts for about 46 of the 54 expected unfilled requests. Validate demand there first.</p></section>
- <section class="scope"><h2>Evidence &amp; limits</h2><p>The demand and cost assumptions are simulated. Check the mix against actual orders and fitting outcomes before committing stock.</p></section>
- </div>
- <section class="wrap demo"><div class="help"><div class="label">Interactive dashboard</div><h2>Try the analysis</h2><p>Set demand to 2,000 and pack size to 50. Compare the assortment costs, then open Stock plan to see how the recommended mix differs from equal quantities.</p>
+<section class="problem"><div class="label">Business question</div><h2>When does adding another size improve fit enough to cover setup costs and inventory risk?</h2><p>A wider size range can improve fit while adding setup work and leaving more stock in the wrong sizes. The buying team needs an order it can actually place, in complete packs, before deciding whether another size is worth the cost.</p></section>
+<section class="analysis" id="analysis"><h2>Independent analysis</h2><p>Clustered 4,082 observations into three to seven size bands. Compared 360 planning cases and allocated a 2,000-unit order in packs of 50.</p><p class="tools">K-means · Inventory allocation · Python · SQL</p></section>
+<section class="scope"><h2>Evidence &amp; limits</h2><p>The demand and cost assumptions are simulated. Check the mix against actual orders and fitting outcomes before committing stock.</p></section>
+</div>
+<section class="wrap demo"><div class="help"><div class="label">Interactive dashboard</div><h2>Try the analysis</h2><p>Set demand to 2,000 and pack size to 50. Compare the assortment costs, then open Stock plan to see how the recommended mix differs from equal quantities.</p>
  <div class="actions"><a class="primary" href="https://sebguo.github.io/size-assortment-inventory-planning/">Open dashboard ↗</a><a class="ghost" href="https://github.com/SebGuo/size-assortment-inventory-planning">Source code ↗</a></div></div>
  <a class="screen" href="https://sebguo.github.io/size-assortment-inventory-planning/" aria-label="Explore A05 dashboard"><picture>
  <source media="(max-width:720px)" srcset="../../assets/mobile/a05.jpg"><img src="../../assets/a05.png" alt="A05 dashboard preview" loading="lazy"></picture></a>
- </section><nav class="wrap flip" aria-label="Browse cases"><a href="../a04/"><span>← A04</span> <span>Pricing strategy</span></a><a href="../a06/"><span>A06 →</span> <span>Customer analytics</span></a></nav></div></main>
+ </section>
+<nav class="wrap flip" aria-label="Browse cases">
+<a href="../a01/" rel="prev"><span>← A01</span><span>Financial sentiment</span></a>
+<a href="../s01/" rel="next"><span>S01 →</span><span>Financial media</span></a></nav></div></main>
 <footer id="contact"><div class="wrap"><div class="contactrow">
 <div><div class="label">Contact</div><h2>Sebastian Guo</h2><p>Barcelona, Spain</p></div>
 <div class="emails"><span>Primary email</span><a href="mailto:sebastianguoxy@gmail.com">sebastianguoxy@gmail.com ↗</a>
