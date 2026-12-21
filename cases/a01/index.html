@@ -7,8 +7,8 @@
 <meta property="og:type" content="website"><meta property="og:title" content="A01 · Financial Sentiment &amp; Customer Intelligence | Sebastian Guo">
 <meta property="og:description" content="A rise in withdrawal complaints warrants a service check. A financial news classifier needs a separate evaluation."><meta property="og:image" content="https://sebguo.github.io/assets/a01.png">
 <meta name="theme-color" content="#070c14"><link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=10">
-<script src="../../assets/site.js?v=5" defer></script></head>
+<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=12">
+<script src="../../assets/site.js?v=6" defer></script></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="identity" href="../../" aria-label="Sebastian Guo home"><img src="../../assets/avatar.png" alt="" width="42" height="42"><span>Sebastian Guo</span></a>
@@ -26,13 +26,13 @@
  <div class="read-links"><a href="https://sebguo.github.io/ai-financial-sentiment-analytics/">Open dashboard ↗</a><a href="#analysis">How it works ↓</a></div></div></section>
 <div class="wrap readgrid">
 <div class="author"><span class="brand upf"><img alt="" src="../../assets/brands/upf.png" loading="lazy"></span><div><b>Sebastian Guo · UPF Barcelona School of Management</b><p>MSc in Management · Business Analytics · 2026</p></div></div>
-<section class="contribution"><h2>Coursework and contribution</h2><p>Contributed to a UPF team study comparing five financial news models. Independently built a monitoring example for 480 synthetic service posts, presented alongside the study as one case.</p></section>
+<section class="contribution"><h2>Coursework and contribution</h2><p>Contributed to a UPF team study comparing five financial news models. Independently built a monitoring example for 480 example service posts, presented alongside the study as one case.</p></section>
 <section class="decision"><h2>Recommendation</h2><p>Retest the two strongest classifiers on the same held-out sample. In the separate demo, negative withdrawal posts rose from 20% to 70% on one platform. Check duplicates and timestamps against service logs before escalation.</p><p>The embedding and financial classifiers reported macro F1 scores of 0.6932 and 0.6855. The small gap makes error analysis valuable. Before deployment, run both on the same labelled service examples and measure missed complaints, false alarms and response time.</p></section>
-<aside class="snapshot"><div class="label">Simulated example</div><h2>Negative withdrawal posts</h2>
+<aside class="snapshot"><div class="label">Complaint monitoring</div><h2>Negative withdrawal posts</h2>
  <dl><div><dt>Atlas · baseline</dt><dd>20%</dd></div><div><dt>Atlas · latest</dt><dd>70%</dd></div><div><dt>Birch · latest</dt><dd>20%</dd></div></dl><p>The comparison platform stayed at 20%. A spike isolated to one platform is a reason to check service logs. It cannot confirm an outage by itself.</p></aside>
 <section class="problem"><div class="label">Business question</div><h2>Which financial news models merit retesting, and which customer complaints need a manual review?</h2><p>A customer can be pessimistic about the market and satisfied with the platform. Those two opinions have different business implications. The team study evaluated financial headlines. The separate operations exercise asks which service issue needs investigation today.</p></section>
 <section class="analysis" id="analysis"><h2>Independent analysis</h2><p>Compared reported macro F1 scores across five models. For service feedback, used SQL window functions to measure changes in complaint share by topic, date and platform.</p><p class="tools">Model evaluation · SQL window functions · Python</p></section>
-<section class="scope"><h2>Evidence &amp; limits</h2><p>The model scores come from the team’s presentation. The service posts have predefined labels. News classification scores do not measure performance on customer complaints.</p></section>
+<section class="scope"><h2>Evidence &amp; limits</h2><p>The model scores come from the team’s presentation. The monitoring example uses generated posts with predefined labels. News classification scores do not measure performance on customer complaints.</p></section>
 </div>
 <section class="wrap demo"><div class="help"><div class="label">Interactive dashboard</div><h2>Try the analysis</h2><p>In Feedback, compare Withdrawals for Atlas Demo and Birch Demo. Open Review queue to inspect the flagged topic, then LLM benchmark for the separate team results.</p>
  <div class="actions"><a class="primary" href="https://sebguo.github.io/ai-financial-sentiment-analytics/">Open dashboard ↗</a><a class="ghost" href="https://github.com/SebGuo/ai-financial-sentiment-analytics">Source code ↗</a></div></div>

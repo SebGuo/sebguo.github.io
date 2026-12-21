@@ -7,8 +7,8 @@
 <meta property="og:type" content="website"><meta property="og:title" content="A06 · Customer Retention &amp; Churn Analytics | Sebastian Guo">
 <meta property="og:description" content="The model identified 49.7% of churn in the highest-risk 20% of the test set. A controlled pilot would show whether an offer changes that outcome."><meta property="og:image" content="https://sebguo.github.io/assets/a06.png">
 <meta name="theme-color" content="#070c14"><link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=10">
-<script src="../../assets/site.js?v=5" defer></script></head>
+<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=12">
+<script src="../../assets/site.js?v=6" defer></script></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="identity" href="../../" aria-label="Sebastian Guo home"><img src="../../assets/avatar.png" alt="" width="42" height="42"><span>Sebastian Guo</span></a>
@@ -31,7 +31,7 @@
 <aside class="snapshot"><div class="label">Model results</div><h2>Top fifth of the test set</h2>
  <dl><div><dt>Accounts selected</dt><dd>282</dd></div><div><dt>Observed churn events</dt><dd>186</dd></div><div><dt>Expected at random</dt><dd>≈75</dd></div></dl><p>The 186 events represent 49.7% of the 374 recorded churn events in the test set. Only a controlled experiment can estimate how many losses outreach prevents.</p></aside>
 <section class="problem"><div class="label">Business question</div><h2>If a retention team can contact one customer in five, how much churn can it identify and how should it test an offer?</h2><p>A risk score can prioritise customers for contact. The decision to fund a campaign also depends on how many of those customers would stay because of the offer.</p></section>
-<section class="analysis" id="analysis"><h2>Independent analysis</h2><p>The lab model used 7,043 accounts, with 1,409 held out for testing, and achieved a ROC AUC of 0.842. The independent analysis compared 20 targeting levels and 900 simulated financial scenarios.</p><p class="tools">Logistic regression · Pilot design · Python · SQL</p></section>
+<section class="analysis" id="analysis"><h2>Independent analysis</h2><p>The lab model used 7,043 accounts, with 1,409 held out for testing, and achieved a ROC AUC of 0.842. The independent analysis compared 20 targeting levels and 900 financial scenarios.</p><p class="tools">Logistic regression · Pilot design · Python · SQL</p></section>
 <section class="scope"><h2>Evidence &amp; limits</h2><p>The data contain no treatment assignments. A churn score predicts risk and cannot identify who would stay because of an offer.</p></section>
 </div>
 <section class="wrap demo"><div class="help"><div class="label">Interactive dashboard</div><h2>Try the analysis</h2><p>Choose a 20% outreach pool in Risk ranking. Open Pilot value and compare the benefit needed to cover contact costs. Review Validation before using the scores to set a budget.</p>

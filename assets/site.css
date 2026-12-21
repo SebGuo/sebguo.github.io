@@ -146,16 +146,6 @@ figure.flow{max-width:590px;margin:26px 0 22px;scroll-margin-top:24px;padding-to
 .jobcap{display:flex;flex-direction:column;align-items:center;gap:8px}
 .jobcap .brand{min-height:54px}
 .job .period{color:#a5bdd6;letter-spacing:0;white-space:nowrap}
-.mexc-roles{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;margin-top:8px}
-.mexc-roles section{position:relative;display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start}
-.mexc-roles section+section::before{content:"";position:absolute;inset:3px auto 2px -16px;width:1px;background:var(--line)}
-.mexc-roles h4{font-size:14px;line-height:1.6;font-weight:500;letter-spacing:0;color:#a6e2fc;text-wrap:pretty}
-.mexc-roles .period{margin-top:3px}
-@media(max-width:559px){
- .mexc-roles{display:flex;flex-direction:column;gap:17px}
- .mexc-roles section{display:flex;flex-direction:column}
- .mexc-roles section+section::before{display:none}
-}
 @media(max-width:359px){
  .jobcap .brand.dccc{--mobile-width:136px}
 }
@@ -260,7 +250,7 @@ footer{background:radial-gradient(ellipse at 25% 80%,#102035 0,transparent 62%),
  .primary,.ghost,.help .actions a{padding:12px 8px;min-height:47px;font-size:14px;gap:10px}
  .tiles{grid-template-columns:1fr;gap:10px;margin-top:13px}.tile{min-height:103px;padding:12px 35px 12px 95px;align-items:center;border-radius:12px}
  .tile .illustration{inset:50% auto auto 7px;transform:translateY(-50%);width:80px}.tile .label{display:block;letter-spacing:.04em;font-size:10px}.tile strong{font-size:27px;margin-top:3px}.tile p{max-width:100%;margin-top:4px;font-size:13px;line-height:1.4}.corner{font-size:17px;right:13px;top:11px}
- .work{padding-block:35px 0}.workbar{align-items:flex-start;flex-direction:column;gap:15px}.filters{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}.filters a{padding:0 2px;font-size:13px}.filters a span{margin-left:0;font-size:11px}
+ .work{padding-block:35px 0}.workbar{align-items:flex-start;flex-direction:column;gap:15px}.filters{width:100%;display:grid;grid-template-columns:repeat(5,auto)}.filters a{padding:0 2px;font-size:13px}.filters a span{margin-left:0;font-size:11px}
  .collection{padding-top:17px}.groupintro .brand{grid-column:2;grid-row:1;justify-self:end;width:96px}
  .cards{grid-template-columns:1fr;gap:13px}.card{padding:19px 18px 9px;border-radius:13px}.card h3{font-size:21px;margin:12px 0 9px}.card p{font-size:15px;line-height:1.53;margin-bottom:17px}.topline{gap:10px;font-size:12px}.num{font-size:13px;gap:10px}.links{padding-top:6px;gap:18px}.links a{font-size:14px}.groupfoot{justify-content:flex-start;margin-top:6px}
  .job{grid-template-columns:1fr;gap:13px;padding:22px 0}.job:first-child{padding-top:21px;border-top:1px solid var(--line)}.job:last-child{padding-bottom:0}.jobcap{flex-direction:row;align-items:center;justify-content:space-between}.job h3{font-size:20px}.job .period{font-size:12px}.job p{font-size:15px}.jobcap .brand{width:var(--mobile-width);min-height:0}
@@ -457,18 +447,19 @@ footer{padding-bottom:env(safe-area-inset-bottom,0px)}
 .section-title a{display:inline-flex;align-items:center;gap:8px;min-height:44px;white-space:nowrap}
 .section-title a:hover,.job p a:hover{text-decoration:underline;text-underline-offset:4px}
 .section-title h2,.workbar h2,.media-feature h2{font-size:clamp(32px,3.1vw,46px);line-height:1.12}
-.timeline>.job{padding-block:30px 34px;border-bottom:1px solid #314052}
-.mexc-roles{column-gap:56px;margin-top:12px}
-.mexc-roles section+section::before{left:-28px}
-.mexc-roles h4{font-size:16px;font-weight:600}
-.mexc-roles p{font-size:16px;line-height:1.6}
-.earlier{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%}
-.earlier .job{grid-template-columns:minmax(124px,24%) 1fr;gap:clamp(16px,1.6vw,25px)}
-.earlier .job:nth-child(-n+2){border-top:none}
-.earlier .job:nth-last-child(-n+2){padding-bottom:0}
-.earlier .jobcap .period{font-size:11.5px}
-.earlier h3,.schools h3{font-size:20px;letter-spacing:-.032em}
-.earlier .job p,.schools .job p{line-height:1.58}
+
+/* Each employer occupies its own row. Multiple roles follow in reverse date order. */
+.timeline .job{grid-template-columns:clamp(140px,14vw,184px) minmax(0,1fr);gap:clamp(26px,3vw,48px);padding:26px 0}
+.timeline .job:last-child{padding-bottom:0}
+.timeline .jobcap{padding-top:2px;align-items:center}
+.timeline .position{display:flex;align-items:baseline;justify-content:space-between;gap:8px 26px}
+.timeline .role{margin-top:7px}
+.timeline .role+.role{margin-top:17px;border-top:1px solid #253548;padding-top:16px}
+.timeline h4{font-size:16px;line-height:1.4;font-weight:600;letter-spacing:-.012em;color:#a6e2fc;text-wrap:pretty}
+.timeline .period{font-size:13px;text-align:right}
+.timeline p{font-size:16px;line-height:1.58;margin-top:7px;max-width:90ch}
+.schools h3{font-size:20px;letter-spacing:-.032em}
+.schools .job p{line-height:1.58}
 .brand.dccc img{filter:drop-shadow(0 0 .7px #fff) drop-shadow(0 0 1px #e6f4ff99)}
 .jobcap .brand.cbs{--ink:#698bce;--mark-width:92px;--mobile-width:83px}
 .jobcap .cueb{--mark-width:55px;filter:brightness(1.34) saturate(.91)}
@@ -485,13 +476,9 @@ footer{padding-bottom:env(safe-area-inset-bottom,0px)}
 .skills h3{font-size:19px;letter-spacing:-.022em}
 .skills p{font-size:15px;margin-top:9px}
 @media(max-width:1060px){
- .earlier{column-gap:4%}.earlier .job{display:block}.earlier .jobcap{flex-direction:row;justify-content:space-between;margin-bottom:9px}
- .mexc-roles{column-gap:34px}.mexc-roles section+section::before{left:-17px}
  .schools{gap:3%}.schools .jobcap .brand.upf{width:102px}.schools .period{font-size:11px}
 }
 @media(max-width:900px){
- .mexc-roles p{font-size:15px}
- .timeline>.job{display:block}.timeline>.job .jobcap{flex-direction:row;justify-content:space-between;margin-bottom:10px}
  .schools{display:block}.schools .job{display:grid;grid-template-columns:136px 1fr;gap:24px;padding-bottom:24px}
  .schools .job+.job{border-top:1px solid var(--line)}
  .schools .jobcap{flex-direction:column;justify-content:flex-start}
@@ -502,16 +489,10 @@ footer{padding-bottom:env(safe-area-inset-bottom,0px)}
  .section-title{gap:10px;padding-bottom:19px}
  .section-title h2,.workbar h2,.media-feature h2{font-size:clamp(27px,6.4vw,34px);line-height:1.12}
  .section-title a{font-size:13px}
- .earlier{display:block}
- .timeline>.job,.earlier .job,.schools .job{display:block;padding:22px 0;border:none}
- .earlier .job,.earlier .job:nth-child(2){border-top:1px solid var(--line)}
- .earlier .job:nth-last-child(2){padding-bottom:22px}
- .earlier .job:last-child{padding-bottom:0}
- .timeline>.job .jobcap,.earlier .jobcap,.schools .jobcap{flex-direction:row;justify-content:space-between;margin-bottom:14px}
+ .schools .job{display:block;padding:22px 0;border:none}
+ .schools .jobcap{flex-direction:row;justify-content:space-between;margin-bottom:14px}
  .schools .jobcap .brand{height:auto}
  .timeline .jobcap .period,.schools .jobcap .period{font-size:12px}
- .mexc-roles{margin-top:10px}
- .mexc-roles h4{font-size:15px}
  .skills{display:grid;padding-top:20px;gap:22px}
 }
 /* Cases are ordered by relevance, with the original project IDs retained for deep links. */
@@ -574,7 +555,6 @@ footer{padding-bottom:env(safe-area-inset-bottom,0px)}
 
 
 @media(min-width:721px){
- .earlier .job:first-child{padding-top:25px}
  .tile{align-items:flex-start}
  .tile p{max-width:65%;text-wrap:balance}
 }
@@ -583,9 +563,6 @@ footer{padding-bottom:env(safe-area-inset-bottom,0px)}
 }
 @media(min-width:901px) and (max-height:830px){
  .tile{padding-block:18px 14px}
-}
-@media(max-width:720px){
- .earlier .job:first-child{border-top:1px solid var(--line)}
 }
 .prototype{margin:0;scroll-margin-top:24px;min-width:0}
 .prototype img{width:100%;height:auto;border-radius:12px;border:1px solid #2b4157}
@@ -623,3 +600,43 @@ footer{padding-bottom:env(safe-area-inset-bottom,0px)}
  .highlights .tile{padding-block:14px}
  .highlights .tile strong{margin-top:5px}
 }
+
+@media(max-width:1000px){
+ .timeline .job{grid-template-columns:136px minmax(0,1fr);gap:24px}
+ .timeline p,.timeline h4{font-size:15px}
+ .timeline .period{font-size:12px}
+}
+@media(max-width:720px){
+ .timeline .job{display:block;border-top:1px solid var(--line);padding:23px 0}
+ .timeline .job:first-child{border-top:none}
+ .timeline .jobcap{margin-bottom:13px;padding-top:0}
+ .timeline .position{align-items:flex-start;flex-direction:column;gap:4px}
+ .timeline .period{text-align:left}
+ .timeline .role+.role{margin-top:15px;padding-top:14px}
+ .filters{display:flex;gap:2px;width:100%;justify-content:space-between}
+ .filters a{flex:1;padding:0 3px;font-size:13px;white-space:nowrap}
+ .filters a span{font-size:11px;margin-left:3px}
+}
+@media(max-width:475px){
+ .filters a{flex-direction:column;font-size:12px;line-height:1.3}
+ .filters a span{margin:2px 0 0}
+ .filters a:first-child{padding-inline:7px}
+}
+@media(max-width:350px){
+ .filters a{font-size:11.5px}
+}
+
+/* Chart previews keep their original scale and link to the full dashboards. */
+.chart-view{display:block;background:#0a0f17;border-radius:12px;border:1px solid #334458;margin-bottom:32px;align-self:center}
+.chart-head{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:15px;letter-spacing:-.02em;color:#e3eefa;padding:16px 4%;border-bottom:1px solid #243141}
+.chart-head span{font:400 12px/1.3 var(--mono);letter-spacing:0;color:var(--accent)}
+.chart-view picture{display:block;position:relative;overflow:hidden;padding-bottom:var(--height)}
+.chart-view img{position:absolute;inset:0 auto auto 0;margin-top:calc(-1 * var(--cut));width:100%;height:auto}
+.chart-view:hover{border-color:var(--accent)}
+@media(max-width:1000px){.chart-head{font-size:14px;gap:8px}.chart-head span{font-size:11px}}
+@media(max-width:720px){
+ .chart-view{mask-image:none;max-height:none;margin-bottom:20px}
+ .chart-view picture{padding-bottom:var(--mobile-height)}
+ .chart-view img{margin-top:calc(-1 * var(--mobile-cut))}
+}
+@media(max-width:380px){.chart-head{font-size:12px}.chart-head span{font-size:10px}}

@@ -2,13 +2,13 @@
 <html lang="en-GB"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>M04 · Customer Lifecycle &amp; Reactivation | Sebastian Guo</title>
-<meta name="description" content="A $5 reward brought back the most customers in the simulation. Email and in-app messages without a reward generated more net value."><meta name="author" content="Sebastian Guo">
+<meta name="description" content="Planned and set up UK win-back campaigns at MEXC, from selecting inactive customers to checking reward eligibility before payout."><meta name="author" content="Sebastian Guo">
 <link rel="canonical" href="https://sebguo.github.io/cases/m04/"><meta property="og:url" content="https://sebguo.github.io/cases/m04/">
 <meta property="og:type" content="website"><meta property="og:title" content="M04 · Customer Lifecycle &amp; Reactivation | Sebastian Guo">
-<meta property="og:description" content="A $5 reward brought back the most customers in the simulation. Email and in-app messages without a reward generated more net value."><meta property="og:image" content="https://sebguo.github.io/assets/m04.jpg">
+<meta property="og:description" content="Planned and set up UK win-back campaigns at MEXC, from selecting inactive customers to checking reward eligibility before payout."><meta property="og:image" content="https://sebguo.github.io/assets/barcelona-card.jpg">
 <meta name="theme-color" content="#070c14"><link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=10">
-<script src="../../assets/site.js?v=5" defer></script></head>
+<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=12">
+<script src="../../assets/site.js?v=6" defer></script></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="identity" href="../../" aria-label="Sebastian Guo home"><img src="../../assets/avatar.png" alt="" width="42" height="42"><span>Sebastian Guo</span></a>
@@ -19,24 +19,24 @@
 </div></header>
 <main id="main"><div class="detail tint4">
 <section class="casehead"><div class="wrap caseinner">
- <a class="back" href="../../#Simulation">← Independent simulations</a>
- <div class="topline"><span class="num">M04</span><span>Independent simulation</span></div>
+ <a class="back" href="../../#Professional">← MEXC projects</a>
+ <div class="topline"><span class="num">M04</span><span>MEXC · Customer reactivation</span></div>
  <h1>Customer Lifecycle &amp; Reactivation</h1>
- <p class="take">A $5 reward brought back the most customers in the simulation. Email and in-app messages without a reward generated more net value.</p>
+ <p class="take">Planned and set up UK win-back campaigns at MEXC, from selecting inactive customers to checking reward eligibility before payout.</p>
  <div class="read-links"><a href="https://sebguo.github.io/customer-reactivation-analytics/">Open dashboard ↗</a><a href="#analysis">How it works ↓</a></div></div></section>
 <div class="wrap readgrid">
-<div class="author"><div><b>Sebastian Guo · Independent simulation</b><p>Synthetic data · Illustrative business decisions</p></div></div>
-<section class="contribution"><h2>Independent project</h2><p>Designed a comparison of email, in-app messages and cash rewards using 12,000 synthetic accounts. The exercise draws on experience segmenting inactive customers and planning campaigns in the UK.</p></section>
-<section class="decision"><h2>Recommendation</h2><p>Test email and in-app messages first. The $5 offer produced the most returns but lost $598 per 1,000 assigned accounts. Email earned $251 and in-app messaging earned $240 per 1,000 in the same model.</p><p>The holdout had 295 returns against 538 with a reward, implying 243 additional returns. The offer still paid all 538 qualifying customers. At that response rate the model breaks even around $1.66 per reward. A smaller offer would need its own test because it could change behaviour.</p></section>
-<aside class="snapshot"><div class="label">Simulated example</div><h2>Net value per 1,000 assigned</h2>
- <dl><div><dt>Email</dt><dd>+$250.99</dd></div><div><dt>In-app message</dt><dd>+$239.70</dd></div><div><dt>Email and $5</dt><dd>−$598.42</dd></div></dl><p>The $11.29 difference between the two channels without a reward is too small to pick a winner from these comparisons alone. Run a direct test with a holdout.</p></aside>
+<div class="author"><span class="brand mexc"><img alt="" src="../../assets/brands/mexc.webp" loading="lazy"></span><div><b>Sebastian Guo · MEXC Global</b><p>Marketing &amp; Strategy Manager<span class="split"> · </span><span class="market">UK · Jul–Dec 2025</span></p></div></div>
+<section class="contribution"><h2>Professional contribution</h2><p>Segmented inactive UK customers and estimated what each offer would cost. Set up email and in-app messages for the selected audiences.</p></section>
+<section class="decision"><h2>Reward eligibility</h2><p>Reviewed participation against campaign rules and flagged potential reward abuse before payout.</p></section>
+<aside class="snapshot"><div class="label">MEXC Global</div><h2>Win-back campaigns</h2>
+ <dl><div><dt>Market</dt><dd>UK</dd></div><div><dt>Outreach</dt><dd>Email &amp; in-app</dd></div><div><dt>Payout checks</dt><dd>Eligibility</dd></div></dl><p>An offer pays every eligible customer who returns. Its value depends on how many would have come back with a reminder alone.</p></aside>
 <section class="problem"><div class="label">Business question</div><h2>Does a reward generate enough additional paid trading to cover the cost of bringing customers back?</h2><p>Some inactive customers come back without a reminder. A campaign that rewards every returning customer pays for both natural and additional returns. The no-contact group makes the size of that difference visible.</p></section>
-<section class="analysis" id="analysis"><h2>Simulation design</h2><p>Split 12,000 synthetic accounts across three inactivity bands and four groups. Measured paid returns within 14 days against a holdout, then checked repeat trading after 7 and 30 days.</p><p class="tools">Experiment design · Holdouts · SQL · Python</p></section>
-<section class="scope"><h2>Evidence &amp; limits</h2><p>All treatment effects and financial results are simulated. The example does not report a live MEXC experiment.</p></section>
+<section class="analysis" id="analysis"><h2>Reward analysis</h2><p>Compared email, in-app messaging and a $5 offer with a group that received no message. The public model covers 12,000 accounts across three inactivity bands. It measures returns to paid trading within 14 days and repeat trading after 7 and 30 days.</p><p>In the model, 538 customers returned with the offer and 295 returned without contact. All 538 qualified for the reward, but only 243 returns were additional. At that response rate the break-even reward is about $1.66. A smaller offer would need its own test.</p><p class="tools">Experiment design · Holdouts · SQL · Python</p></section>
+<section class="scope"><h2>Dashboard data</h2><p>The dashboard uses generated account records to demonstrate how to compare incentive costs and repeat trading. Its estimates depend on the response rate and reward amount.</p></section>
 </div>
 <section class="wrap demo"><div class="help"><div class="label">Interactive dashboard</div><h2>Try the analysis</h2><p>Choose an inactivity band, then lower the reward with the slider. The calculation changes the cost and holds the observed response fixed.</p>
  <div class="actions"><a class="primary" href="https://sebguo.github.io/customer-reactivation-analytics/">Open dashboard ↗</a><a class="ghost" href="https://github.com/SebGuo/customer-reactivation-analytics">Source code ↗</a></div></div>
- <a class="screen" href="https://sebguo.github.io/customer-reactivation-analytics/" aria-label="Explore M04 dashboard"><picture>
+ <a class="screen chart-view" style="--cut:23.8235%;--height:47.1324%;--mobile-cut:116.4103%;--mobile-height:83.5897%" href="https://sebguo.github.io/customer-reactivation-analytics/" aria-label="Explore M04 dashboard with example data"><span class="chart-head"><b>Reactivation offers</b><span>Example data</span></span><picture>
  <source media="(max-width:720px)" srcset="../../assets/mobile/m04.jpg"><img src="../../assets/m04.jpg" alt="M04 dashboard preview" loading="lazy"></picture></a>
  </section>
 <nav class="wrap flip" aria-label="Browse cases">

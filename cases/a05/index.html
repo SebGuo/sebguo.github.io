@@ -7,8 +7,8 @@
 <meta property="og:type" content="website"><meta property="og:title" content="A05 · Size Assortment &amp; Inventory Planning | Sebastian Guo">
 <meta property="og:description" content="Four sizes give the lowest expected cost at the planned volume. The largest size carries most of the shortage risk."><meta property="og:image" content="https://sebguo.github.io/assets/a05.png">
 <meta name="theme-color" content="#070c14"><link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=10">
-<script src="../../assets/site.js?v=5" defer></script></head>
+<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=12">
+<script src="../../assets/site.js?v=6" defer></script></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="identity" href="../../" aria-label="Sebastian Guo home"><img src="../../assets/avatar.png" alt="" width="42" height="42"><span>Sebastian Guo</span></a>
@@ -20,7 +20,7 @@
 <main id="main"><div class="detail tint10">
 <section class="casehead"><div class="wrap caseinner">
  <a class="back" href="../../#Academic">← UPF projects</a>
- <div class="topline"><span class="num">A05</span><span>UPF · Course lab · Purchasing simulation</span></div>
+ <div class="topline"><span class="num">A05</span><span>UPF · Course lab · Inventory planning</span></div>
  <h1>Size Assortment &amp; Inventory Planning</h1>
  <p class="take">Four sizes give the lowest expected cost at the planned volume. The largest size carries most of the shortage risk.</p>
  <div class="read-links"><a href="https://sebguo.github.io/size-assortment-inventory-planning/">Open dashboard ↗</a><a href="#analysis">How it works ↓</a></div></div></section>
@@ -32,7 +32,7 @@
  <dl><div><dt>Size 1</dt><dd>500</dd></div><div><dt>Size 2</dt><dd>550</dd></div><div><dt>Size 3</dt><dd>550</dd></div><div><dt>Size 4</dt><dd>400</dd></div></dl><p>Forty packs of 50 units fill the 2,000-unit order. The proposed mix covers 97.30% of modelled requests compared with 96.17% for equal packs.</p></aside>
 <section class="problem"><div class="label">Business question</div><h2>When does adding another size improve fit enough to cover setup costs and inventory risk?</h2><p>A wider size range can improve fit while adding setup work and leaving more stock in the wrong sizes. The buying team needs an order it can actually place, in complete packs, before deciding whether another size is worth the cost.</p></section>
 <section class="analysis" id="analysis"><h2>Independent analysis</h2><p>Clustered 4,082 observations into three to seven size bands. Compared 360 planning cases and allocated a 2,000-unit order in packs of 50.</p><p class="tools">K-means · Inventory allocation · Python · SQL</p></section>
-<section class="scope"><h2>Evidence &amp; limits</h2><p>The demand and cost assumptions are simulated. Check the mix against actual orders and fitting outcomes before committing stock.</p></section>
+<section class="scope"><h2>Evidence &amp; limits</h2><p>The purchasing model uses assumed demand and costs. Check the mix against actual orders and fitting outcomes before committing stock.</p></section>
 </div>
 <section class="wrap demo"><div class="help"><div class="label">Interactive dashboard</div><h2>Try the analysis</h2><p>Set demand to 2,000 and pack size to 50. Compare the assortment costs, then open Stock plan to see how the recommended mix differs from equal quantities.</p>
  <div class="actions"><a class="primary" href="https://sebguo.github.io/size-assortment-inventory-planning/">Open dashboard ↗</a><a class="ghost" href="https://github.com/SebGuo/size-assortment-inventory-planning">Source code ↗</a></div></div>

@@ -5,10 +5,10 @@
 <meta name="description" content="A UK access problem led to a shared download page that MEXC adopted globally. Customers could follow instructions for their device and market or use the mobile website."><meta name="author" content="Sebastian Guo">
 <link rel="canonical" href="https://sebguo.github.io/cases/m01/"><meta property="og:url" content="https://sebguo.github.io/cases/m01/">
 <meta property="og:type" content="website"><meta property="og:title" content="M01 · App Distribution &amp; Mobile Web Access | Sebastian Guo">
-<meta property="og:description" content="A UK access problem led to a shared download page that MEXC adopted globally. Customers could follow instructions for their device and market or use the mobile website."><meta property="og:image" content="https://sebguo.github.io/assets/m01.jpg">
+<meta property="og:description" content="A UK access problem led to a shared download page that MEXC adopted globally. Customers could follow instructions for their device and market or use the mobile website."><meta property="og:image" content="https://sebguo.github.io/assets/barcelona-card.jpg">
 <meta name="theme-color" content="#070c14"><link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=10">
-<script src="../../assets/site.js?v=5" defer></script></head>
+<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=12">
+<script src="../../assets/site.js?v=6" defer></script></head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="identity" href="../../" aria-label="Sebastian Guo home"><img src="../../assets/avatar.png" alt="" width="42" height="42"><span>Sebastian Guo</span></a>
@@ -20,7 +20,7 @@
 <main id="main"><div class="detail tint1">
 <section class="casehead"><div class="wrap caseinner">
  <a class="back" href="../../#Professional">← MEXC projects</a>
- <div class="topline"><span class="num">M01</span><span>MEXC · Professional case with simulation</span></div>
+ <div class="topline"><span class="num">M01</span><span>MEXC · Product operations</span></div>
  <h1>App Distribution &amp; Mobile Web Access</h1>
  <p class="take">A UK access problem led to a shared download page that MEXC adopted globally. Customers could follow instructions for their device and market or use the mobile website.</p>
  <div class="read-links"><a href="#design">View wireframes ↓</a><a href="https://github.com/SebGuo/global-app-distribution-operations/blob/main/delivery.md">Product brief ↗</a><a href="https://sebguo.github.io/global-app-distribution-operations/">Funnel dashboard ↗</a></div></div></section>
@@ -29,11 +29,11 @@
 <section class="contribution"><h2>Professional contribution</h2><p>Identified a gap in UK app access, secured approval from headquarters and led delivery with IT. Wrote the requirements, drew wireframes and worked with regional teams on localised instructions, routing and tracking.</p></section>
 <figure class="prototype" id="design"><figcaption><span class="label">Reconstructed wireframes</span><a href="../../assets/mobile-access-wireframes.svg" aria-label="Enlarge the two wireframes">Enlarge ↗</a></figcaption><a href="https://github.com/SebGuo/global-app-distribution-operations/blob/main/prototype.svg" aria-label="Open wireframes on GitHub"><img src="../../assets/mobile-access-wireframes.svg" alt="The device selector leads to installation instructions specific to the customer’s phone." width="900" height="440"></a></figure>
 <section class="decision"><h2>What changed</h2><p>Regional teams could update instructions in one place while existing campaign links stayed valid. Supported the global rollout and coordinated the backend changes that let customers use the mobile website without installing the app.</p></section>
-<aside class="snapshot"><div class="label">Independent analysis · Simulated data</div><h2>Registrations by route</h2>
- <dl><div><dt>App</dt><dd>6,378</dd></div><div><dt>Website</dt><dd>3,966</dd></div><div><dt>Other</dt><dd>1,679</dd></div></dl><p>The app route accounts for 6,378 of 12,023 simulated registrations. Crediting all signups to the download page would include 5,645 from other routes.</p></aside>
+<aside class="snapshot"><div class="label">MEXC Global</div><h2>Mobile access</h2>
+ <dl><div><dt>Launch market</dt><dd>UK</dd></div><div><dt>Rollout</dt><dd>Global</dd></div><div><dt>Platforms</dt><dd>iOS &amp; Android</dd></div></dl><p>Customers could also open the mobile website and add a shortcut to their home screen. Regional teams could update the instructions without replacing campaign links.</p></aside>
 <section class="problem"><div class="label">Business question</div><h2>How could UK customers reach the right installation instructions when app availability varied by device and market?</h2><p>A link shared in a community post could circulate for weeks after the installation instructions changed. An iPhone owner and an Android owner following the same post could face different store options. Keeping every campaign post current would have left regional teams fixing the same problem repeatedly.</p></section>
-<section class="analysis" id="analysis"><h2>Independent analysis</h2><p>Used SQL to separate app, website and other registrations in a synthetic UK dataset. Reconciled 42 monthly channel groups in Python. Of every 100 download clicks, roughly 48 on iOS and 57 on Android led to a matched first open. Check tracking across the app store handover before changing the guide.</p><figure class="flow" id="signups" aria-label="Simulated UK registrations by channel and route. App 6,378, website 3,966 and other routes 1,679.">
-<span class="flow-head"><strong>12,023 UK signups</strong><span>Simulated data</span></span><span class="streams" aria-hidden="true">
+<section class="analysis" id="analysis"><h2>Registration analysis</h2><p>Used SQL to separate app, web and other signups, then reconciled 42 monthly channel groups in Python. In the public model, 6,378 of 12,023 registrations came through the app. Attributing every registration to the download page would overstate its reach by 5,645.</p><figure class="flow" id="signups" aria-label="UK registration model by channel and route. App 6,378, website 3,966 and other routes 1,679.">
+<span class="flow-head"><strong>12,023 UK signups</strong><span>Attribution model</span></span><span class="streams" aria-hidden="true">
 <span class="origin" style="top:7.55%">Paid social</span>
 <span class="origin" style="top:26.42%">Creators</span>
 <span class="origin" style="top:42.11%">Referrals</span>
@@ -41,7 +41,7 @@
 <span class="origin" style="top:70.26%">Paid search</span>
 <span class="origin" style="top:83.41%">Direct</span>
 <span class="origin" style="top:95.75%">Partners</span>
-<img src="../../assets/signup-flow.svg" width="350" height="290" alt="" fetchpriority="high">
+<img src="../../assets/signup-flow.svg?v=2" width="350" height="290" alt="" fetchpriority="high">
 <span class="route" style="top:22.16%;--ink:#89dbff">App<strong>6,378</strong></span>
 <span class="route" style="top:62.26%;--ink:#79e5c4">Website<strong>3,966</strong></span>
 <span class="route" style="top:90.10%;--ink:#ffca8d">Other<strong>1,679</strong></span>
@@ -49,11 +49,11 @@
 <figcaption>July–December 2025 · Each band shows how many people from one channel registered through each route. <a href="https://github.com/SebGuo/global-app-distribution-operations/blob/main/results/funnel.csv">Source data ↗</a></figcaption>
 </figure>
 <p class="tools">Product requirements · Wireframes · SQL · Python</p></section>
-<section class="scope"><h2>Evidence &amp; limits</h2><p>The first UK download page went live 25 days after the proposal. The public funnel uses simulated records. Website registrations cannot show how many visitors added a home screen shortcut.</p></section>
+<section class="scope"><h2>Dashboard data</h2><p>The public funnel uses generated records to show the breakdown of UK signups by channel. Website registrations alone cannot show how many visitors added a home screen shortcut.</p></section>
 </div>
 <section class="wrap demo"><div class="help"><div class="label">Interactive dashboard</div><h2>Try the analysis</h2><p>Choose App under Registration route, then switch between iOS and Android. Compare matched first opens with download clicks before following the funnel to a paid trade.</p>
  <div class="actions"><a class="primary" href="https://sebguo.github.io/global-app-distribution-operations/">Open dashboard ↗</a><a class="ghost" href="https://github.com/SebGuo/global-app-distribution-operations">Source code ↗</a></div></div>
- <a class="screen" href="https://sebguo.github.io/global-app-distribution-operations/" aria-label="Explore M01 dashboard"><picture>
+ <a class="screen chart-view" style="--cut:29.4118%;--height:32.6471%;--mobile-cut:160.5128%;--mobile-height:55.8974%" href="https://sebguo.github.io/global-app-distribution-operations/" aria-label="Explore M01 dashboard with example data"><span class="chart-head"><b>Registration funnel</b><span>Example data</span></span><picture>
  <source media="(max-width:720px)" srcset="../../assets/mobile/m01.jpg"><img src="../../assets/m01.jpg" alt="M01 dashboard preview" loading="lazy"></picture></a>
  </section>
 <nav class="wrap flip" aria-label="Browse cases">

@@ -55,7 +55,9 @@ if (filters) {
       cards.filter(c => !c.hidden).length + (view === 'Social' ? ' project shown' : ' projects shown');
   }
   function followHash() {
-    const view = location.hash.slice(1);
+    const fragment = location.hash.slice(1);
+    // Keep links to the former two-case filter working.
+    const view = fragment === 'Simulation' ? 'Professional' : fragment;
     if (valid.has(view)) {
       display(view);
       section.scrollIntoView({block:'start',behavior:'instant'});
