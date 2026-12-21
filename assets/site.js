@@ -64,7 +64,7 @@ if (filters) {
     } else {
       display('projects');
       // Keep anchors below the catalogue in view when its size changes.
-      if (view === 'education' || view === 'contact') {
+      if (['education','skills','contact'].includes(view)) {
         document.getElementById(view).scrollIntoView({block:'start',behavior:'instant'});
       }
     }
@@ -84,4 +84,34 @@ const printCV = document.querySelector('[data-print]');
 if (printCV) {
   printCV.hidden = false;
   printCV.addEventListener('click', () => window.print());
+}
+
+// Keep the main navigation in sync with the visible section, including filtered views.
+if (bar && filters) {
+  const links = Array.from(bar.querySelectorAll('nav a[href^="#"]'));
+  const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+  let current = null;
+  let pending = false;
+  function showSection() {
+    pending = false;
+    const edge = bar.offsetHeight + Math.min(innerHeight * .25, 160);
+    let next = null;
+    sections.forEach((section, index) => {
+      if (section && section.getBoundingClientRect().top <= edge) next = links[index];
+    });
+    if (scrollY + innerHeight >= document.documentElement.scrollHeight - 3) next = links[links.length - 1];
+    if (next === current) return;
+    if (current) current.removeAttribute('aria-current');
+    if (next) next.setAttribute('aria-current', 'location');
+    current = next;
+  }
+  function scheduleSection() {
+    if (!pending) requestAnimationFrame(showSection);
+    pending = true;
+  }
+  addEventListener('scroll', scheduleSection, {passive:true});
+  addEventListener('resize', scheduleSection);
+  addEventListener('hashchange', scheduleSection);
+  addEventListener('pageshow', scheduleSection);
+  showSection();
 }
