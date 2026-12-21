@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 290" preserveAspectRatio="none" role="img" aria-labelledby="title description">
 <title id="title">UK signups by acquisition channel and registration route</title>
-<desc id="description">UK attribution model, July to December 2025. Of 12,023 signups, 6,378 came through the app, 3,966 through the website and 1,679 through other routes.</desc>
+<desc id="description">UK attribution model, Jul 2025 – Dec 2025. Of 12,023 signups, 6,378 came through the app, 3,966 through the website and 1,679 through other routes.</desc>
 <defs>
 <linearGradient id="App"><stop stop-color="#358cd0"/><stop offset="1" stop-color="#89dbff"/></linearGradient>
 <linearGradient id="Website"><stop stop-color="#138c87"/><stop offset="1" stop-color="#79e5c4"/></linearGradient>
