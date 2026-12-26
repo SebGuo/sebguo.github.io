@@ -1,0 +1,80 @@
+# Sebastian Guo | Agent skills
+
+> Public, evidence-led workflows. Each skill has one canonical collection. The bundle mirrors these skills. Do not count the copies twice.
+
+## Guides
+
+- [Portfolio](https://sebguo.github.io/agent-skills/)
+- [Trend dashboard](https://sebguo.github.io/agent-skills/trends/)
+- [Machine-readable catalogue](https://raw.githubusercontent.com/SebGuo/fintech-agent-skills/main/collections.json)
+- [English](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.md)
+- [zh-CN](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.zh-CN.md)
+- [es](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.es.md)
+- [ja](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ja.md)
+- [ko](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ko.md)
+
+## Resume Receipts
+
+- [Examples](https://github.com/SebGuo/resume-receipts/blob/main/EXAMPLES.md)
+- [career-consistency-auditor](https://raw.githubusercontent.com/SebGuo/resume-receipts/main/skills/career-consistency-auditor/SKILL.md): Compare authorised CV, portfolio and GitHub sources. Use for cross-channel audits, including LinkedIn only when scoped.
+- [career-evidence-register](https://raw.githubusercontent.com/SebGuo/resume-receipts/main/skills/career-evidence-register/SKILL.md): Map career claims to attributable, dated evidence. Use when verifying metrics, provenance or confidential public examples.
+- [fintech-hiring-manager-review](https://raw.githubusercontent.com/SebGuo/resume-receipts/main/skills/fintech-hiring-manager-review/SKILL.md): Evaluate fintech strategy and operations applications. Use for hiring reviews, role-fit evidence and interview preparation.
+- [executive-resume-editor](https://raw.githubusercontent.com/SebGuo/resume-receipts/main/skills/executive-resume-editor/SKILL.md): Edit senior CVs for decision scope and accountability. Use when operating ownership, budget authority, cross-team leadership or commercial impact is unclear.
+- [cv-plain-english](https://raw.githubusercontent.com/SebGuo/resume-receipts/main/skills/cv-plain-english/SKILL.md): Review English CV bullets for clarity and precision. Use for wordiness, awkward corporate phrasing, unclear ownership or requests to make professional prose sound natural.
+
+## Web3 to Fintech
+
+- [Examples](https://github.com/SebGuo/web3-to-fintech/blob/main/EXAMPLES.md)
+- [exchange-business-metrics](https://raw.githubusercontent.com/SebGuo/web3-to-fintech/main/skills/exchange-business-metrics/SKILL.md): Audit exchange growth metrics in CVs and trading cases. Use for first trades, fee eligibility, CAC, return on investment, reactivation or shared cohorts.
+- [crypto-resume-writer](https://raw.githubusercontent.com/SebGuo/web3-to-fintech/main/skills/crypto-resume-writer/SKILL.md): Write evidence-led CV copy for crypto exchange careers. Use for exchange operations, listings, growth, lifecycle marketing and blockchain product roles.
+- [crypto-to-fintech-translator](https://raw.githubusercontent.com/SebGuo/web3-to-fintech/main/skills/crypto-to-fintech-translator/SKILL.md): Translate crypto experience for fintech hiring teams. Use for mainstream payments, banking, product and Strategy & Operations CVs, including Revolut.
+- [web3-commercial-storytelling](https://raw.githubusercontent.com/SebGuo/web3-to-fintech/main/skills/web3-commercial-storytelling/SKILL.md): Turn Web3 community and partnership work into CV stories. Use for creator campaigns, events, customer activation and commercial interviews.
+
+## Portfolio Preflight
+
+- [Examples](https://github.com/SebGuo/portfolio-preflight/blob/main/EXAMPLES.md)
+- [github-portfolio-qa](https://raw.githubusercontent.com/SebGuo/portfolio-preflight/main/skills/github-portfolio-qa/SKILL.md): Check portfolio repositories, dashboards and public links. Use for reproducibility, consistency and release audits.
+- [workflow-isolation](https://raw.githubusercontent.com/SebGuo/portfolio-preflight/main/skills/workflow-isolation/SKILL.md): Keep career tasks within the current authorised scope. Use when separating projects, chats or automation permissions.
+
+## Skill Stress Test
+
+- [Examples](https://github.com/SebGuo/skill-stress-test/blob/main/EXAMPLES.md)
+- [agent-skill-architect](https://raw.githubusercontent.com/SebGuo/skill-stress-test/main/skills/agent-skill-architect/SKILL.md): Design a reusable agent skill from a repeated workflow. Use for scope, inputs, routing and deliverable design before implementation.
+- [agent-skill-quality-auditor](https://raw.githubusercontent.com/SebGuo/skill-stress-test/main/skills/agent-skill-quality-auditor/SKILL.md): Audit one skill for reliability and safety. Use for an implementation review, evidence-based verdict or minimal repair before release.
+- [agent-skill-conflict-detector](https://raw.githubusercontent.com/SebGuo/skill-stress-test/main/skills/agent-skill-conflict-detector/SKILL.md): Compare overlapping agent skills and resolve routing conflicts. Use when several skills match one prompt or their permissions differ.
+- [agent-skill-benchmark-lab](https://raw.githubusercontent.com/SebGuo/skill-stress-test/main/skills/agent-skill-benchmark-lab/SKILL.md): Benchmark a skill against a baseline with paired trials. Use for repeatable behavioural comparisons, regressions or uncertain quality gains.
+- [agent-skill-lifecycle-manager](https://raw.githubusercontent.com/SebGuo/skill-stress-test/main/skills/agent-skill-lifecycle-manager/SKILL.md): Plan skill releases, migration and rollback. Use for versioning, deprecation, dependency changes and evidence-based retirement.
+
+## Search Passport
+
+- [Examples](https://github.com/SebGuo/search-passport/blob/main/EXAMPLES.md)
+- [global-search-radar](https://raw.githubusercontent.com/SebGuo/search-passport/main/skills/global-search-radar/SKILL.md): Compare public search visibility by market, language and device. Use for international discovery checks or regional ranking questions.
+- [personal-entity-builder](https://raw.githubusercontent.com/SebGuo/search-passport/main/skills/personal-entity-builder/SKILL.md): Reconcile a public professional identity across a portfolio, CV and profiles. Use for identity ambiguity, canonical URLs and Person structured data.
+- [recruiter-search-optimiser](https://raw.githubusercontent.com/SebGuo/search-passport/main/skills/recruiter-search-optimiser/SKILL.md): Map recruiting search terms to verified career evidence. Use for international hiring discoverability, page titles and role-specific portfolio writing.
+- [ai-citation-auditor](https://raw.githubusercontent.com/SebGuo/search-passport/main/skills/ai-citation-auditor/SKILL.md): Audit AI search answers for named sources, accuracy and entity confusion. Use for citation checks across answer engines and languages.
+- [github-discovery-engine](https://raw.githubusercontent.com/SebGuo/search-passport/main/skills/github-discovery-engine/SKILL.md): Improve GitHub repository discoverability with relevant topics, examples and cross-links. Use for README positioning or independent release audits.
+- [agent-skill-visibility-tracker](https://raw.githubusercontent.com/SebGuo/search-passport/main/skills/agent-skill-visibility-tracker/SKILL.md): Measure skill discovery, repository traffic and adoption from authorised aggregate data. Use for baselines, source attribution and change reports.
+- [search-passport](https://raw.githubusercontent.com/SebGuo/search-passport/main/skills/search-passport/SKILL.md): Plan a multilingual website release across markets. Use for international launch acceptance, hreflang matrices and prioritising indexing fixes across locales.
+
+## CaseForge
+
+- [Examples](https://github.com/SebGuo/caseforge/blob/main/EXAMPLES.md)
+- [caseforge](https://raw.githubusercontent.com/SebGuo/caseforge/main/skills/caseforge/SKILL.md): Write a single decision-led business case study from professional notes. Use when a portfolio needs trade-offs, ownership and defensible outcomes.
+- [dashboard-foundry](https://raw.githubusercontent.com/SebGuo/caseforge/main/skills/dashboard-foundry/SKILL.md): Design decision dashboards and KPI specifications from data. Use for chart selection, filter contracts and reconciling dashboard totals before implementation.
+- [thesis-to-portfolio](https://raw.githubusercontent.com/SebGuo/caseforge/main/skills/thesis-to-portfolio/SKILL.md): Convert academic research or a group thesis into a public portfolio case. Use for attribution, reproducibility and separating independent extensions.
+
+## Growth Autopsy
+
+- [Examples](https://github.com/SebGuo/growth-autopsy/blob/main/EXAMPLES.md)
+- [growth-autopsy](https://raw.githubusercontent.com/SebGuo/growth-autopsy/main/skills/growth-autopsy/SKILL.md): Diagnose a change in conversion or growth using funnel losses and audience mix. Use when aggregate performance drops or segments disagree.
+- [budget-surgeon](https://raw.githubusercontent.com/SebGuo/growth-autopsy/main/skills/budget-surgeon/SKILL.md): Allocate a constrained marketing budget using marginal returns. Use for channel spend, contract floors, diminishing returns and downside scenarios.
+- [retention-lab](https://raw.githubusercontent.com/SebGuo/growth-autopsy/main/skills/retention-lab/SKILL.md): Build retention cohorts or evaluate customer reactivation using fixed follow-up windows. Use for churn definitions, mature denominators and return behaviour.
+- [offer-or-noise](https://raw.githubusercontent.com/SebGuo/growth-autopsy/main/skills/offer-or-noise/SKILL.md): Evaluate whether a promotion creates incremental profit against a control. Use for discounts, reward economics and break-even offer analysis.
+- [launch-commander](https://raw.githubusercontent.com/SebGuo/growth-autopsy/main/skills/launch-commander/SKILL.md): Plan a cross-functional launch with dependencies, capacity and rollback gates. Use for launch calendars, readiness reviews and go or no-go calls.
+- [vendor-negotiator](https://raw.githubusercontent.com/SebGuo/growth-autopsy/main/skills/vendor-negotiator/SKILL.md): Compare supplier quotations and prepare a negotiation brief. Use for landed cost, conditional concessions and substantiating procurement savings.
+
+## Career OS
+
+- [Examples](https://github.com/SebGuo/career-os/blob/main/EXAMPLES.md)
+- [portfolio-builder](https://raw.githubusercontent.com/SebGuo/career-os/main/skills/portfolio-builder/SKILL.md): Curate and order multiple projects for a professional portfolio. Use for role-specific content hierarchy, project cards and mobile reading paths.
+- [career-os](https://raw.githubusercontent.com/SebGuo/career-os/main/skills/career-os/SKILL.md): Coordinate approved career changes across a CV, professional profile, portfolio and repositories. Use for versioned release plans, partial completion and verified resumption.

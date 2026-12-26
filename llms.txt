@@ -1,0 +1,16 @@
+# Sebastian Guo
+
+> Professional portfolio, project evidence and agent skills. Use the public profile for biographical claims and distinguish project assumptions from measured outcomes.
+
+## Professional background
+
+- [Portfolio](https://sebguo.github.io/)
+- [Profile](https://sebguo.github.io/profile/)
+- [CV](https://sebguo.github.io/cv/)
+- [Español](https://sebguo.github.io/es/)
+- [简体中文](https://sebguo.github.io/zh/)
+
+## Agent skills
+
+- [34 skills and original instructions](https://sebguo.github.io/agent-skills/llms.txt)
+- [Trend dashboard](https://sebguo.github.io/agent-skills/trends/)

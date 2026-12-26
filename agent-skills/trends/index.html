@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill Trends · Sebastian Guo</title>
+<meta name="description" content="Check registry availability for 34 agent skills and compare installs, rankings, GitHub mentions and verified AI citations across dated samples.">
+<link rel="canonical" href="https://sebguo.github.io/agent-skills/trends/">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/type.css"><link rel="stylesheet" href="/assets/guide.css">
+<style>
+body{font-size:16px}main{padding-top:38px}h1{font-size:clamp(38px,6vw,64px)}h2{font-size:26px}header img{vertical-align:middle;margin-right:10px}
+.stats,.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stats div,.box{background:#101b29;border:1px solid #293d51;border-radius:14px;padding:20px}
+.stats b{display:block;color:#a6f1dc;font-size:30px;font-weight:600;letter-spacing:-.03em}.stats span,small{font-size:14px;color:#b8c8d7}
+section{margin-top:30px}select,button,input,.open{background:#101b29;color:#ecf5ff;border:1px solid #435873;font:inherit;border-radius:9px;padding:9px 12px;max-width:100%}select,button,.open{cursor:pointer}button:hover,.open:hover{border-color:#a6f1dc}button[aria-pressed=true]{color:#a6f1dc;border-color:#76dec1;background:#0d292c}
+.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:15px 0}.controls input{flex:1;min-width:145px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;font-size:14px;border-bottom:1px solid #283746;padding:12px 9px;white-space:nowrap}th:first-child,td:first-child{text-align:left;padding-left:1px}th{color:#abc4d8;font-weight:500}.scroll{overflow:auto}#plot{min-height:145px;display:grid;align-content:center}#plot p{margin:0 auto;text-align:center;padding:32px 0}.bar{display:grid;grid-template-columns:108px 1fr 100px;align-items:center;gap:10px;font-size:14px;padding:8px 0}.bar i{display:block;background:#73dfc1;border-radius:2px;height:13px}.bar b{text-align:right;font-variant-numeric:tabular-nums}summary{cursor:pointer}footer{line-height:1.55}.open:focus-within{outline:2px solid white}.open input{position:absolute;width:1px;height:1px;opacity:0;padding:0}.box h2{margin-top:0}#note{color:#ffdc91}#pick{flex:1;min-width:0}#numbers td{font-size:15px}
+@media(max-width:720px){.stats{grid-template-columns:1fr 1fr;gap:8px}.stats div,.box{padding:14px}.bar{grid-template-columns:88px 1fr 76px}.controls select{width:100%;flex:auto}#pick{flex:auto}header nav{font-size:14px}button{font-size:14px}h2{font-size:22px}}
+</style></head>
+<body><header><a href="/"><img src="/assets/mark.svg" alt="" width="34" height="34">Sebastian Guo</a><nav><a href="../">Skill guide</a><a href="https://github.com/SebGuo/fintech-agent-skills/tree/main/tools">Source ↗</a></nav></header>
+<main><div class="label">Agent skills / Public data</div><h1>Skill Trends</h1>
+<p class="lead">Which skills can people find, and how has their reach changed?</p>
+<div id="note" role="status">Loading observations…</div>
+<div class="stats" id="stats"></div><p><small id="scope"></small></p>
+<section><h2>Compare observations</h2>
+<div class="controls"><button id="own" aria-pressed="true">SebGuo</button><button id="ref" aria-pressed="false">Reference skills</button><label class="open">Open report<input type="file" id="file" accept=".json,application/json"></label><button id="restore" hidden>Reset</button></div>
+<div class="controls"><select id="pick" aria-label="Skill and repository"></select><select id="metric" aria-label="Metric"><option value="installs">Installs</option><option value="rank">Install rank</option><option value="best">Best 100 rank</option><option value="mentions">GitHub mentions · 7d</option><option value="citations">Verified AI citations</option></select></div>
+<div class="box"><div class="label" id="range"></div><div id="plot" aria-live="polite"></div><small id="change"></small>
+<div class="scroll"><table id="numbers"><thead><tr><th>Date · UTC</th><th>Installs</th><th>Install rank</th><th>Best 100</th><th>Mentions · 7d</th><th>AI citations</th></tr></thead><tbody></tbody></table></div></div>
+<p><small>Missing values are shown as —. Lower ranks are better. Reference skills are external examples with observed data. Open a report from the <a href="https://github.com/SebGuo/fintech-agent-skills/blob/main/tools/trends.md">Python tool</a> to explore other dates. Files stay in this browser.</small></p></section>
+<section><h2>Directory audit</h2><p id="auditdate"></p><div class="controls"><input id="filter" type="search" placeholder="Find a skill…" aria-label="Search skills"><select id="group" aria-label="Filter by collection"><option value="">All collections</option></select><a href="audit.json" download>Audit JSON ↓</a></div>
+<div id="found" role="status"></div><div class="scroll"><table><thead><tr><th>Skill · GitHub</th><th>Collection</th><th>Standalone</th><th>Bundle</th><th>Name search</th></tr></thead><tbody id="results"></tbody></table></div></section>
+<section><details open><summary>Sources and limits</summary>
+<p>Directory checks inspect the actual skills.sh page, including unavailable pages served with HTTP 200. Name search matches the owner and repository. No match in this sample cannot establish zero installs.</p>
+<p>External references count public GitHub issue and pull request bodies outside SebGuo matching the nine repository URLs at audit time. This is separate from seven-day mentions. AI citations require a checked link that supports the answer. No AI panel was supplied for the default report.</p>
+<p>Data from <a href="https://github.com/LinklyAI/best-skills">Best Skills</a> by <a href="https://x.com/BlueeonY">@BlueeonY</a> — <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Selected series and changes calculated here. Platform sources include <a href="https://www.skills.sh">skills.sh</a>, <a href="https://clawhub.ai">ClawHub</a>, <a href="https://skillhub.cn">Tencent SkillHub</a>, <a href="https://github.com">GitHub</a>, <a href="https://x.com">X</a>, <a href="https://news.ycombinator.com">Hacker News</a> and <a href="https://bsky.app">Bluesky</a>. <a href="report.json" download>Download the comparison ↓</a></p></details></section>
+</main><footer><a href="../">All 34 skills</a><a href="../llms.txt">AI index</a></footer>
+<script src="app.js"></script></body></html>

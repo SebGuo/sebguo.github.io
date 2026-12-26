@@ -1,0 +1,791 @@
+{
+  "date": "2026-12-26",
+  "rows": [
+    {
+      "name": "career-consistency-auditor",
+      "title": "Resume Receipts",
+      "collection": "resume-receipts",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/resume-receipts/career-consistency-auditor",
+        "utc": "2026-12-26T16:49:48.852458+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/career-consistency-auditor",
+        "utc": "2026-12-26T16:49:48.459208+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=career-consistency-auditor",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "career-evidence-register",
+      "title": "Resume Receipts",
+      "collection": "resume-receipts",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/resume-receipts/career-evidence-register",
+        "utc": "2026-12-26T16:49:48.810853+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/career-evidence-register",
+        "utc": "2026-12-26T16:49:50.854282+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=career-evidence-register",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "fintech-hiring-manager-review",
+      "title": "Resume Receipts",
+      "collection": "resume-receipts",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/resume-receipts/fintech-hiring-manager-review",
+        "utc": "2026-12-26T16:49:56.220723+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/fintech-hiring-manager-review",
+        "utc": "2026-12-26T16:49:53.588699+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=fintech-hiring-manager-review",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "executive-resume-editor",
+      "title": "Resume Receipts",
+      "collection": "resume-receipts",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/resume-receipts/executive-resume-editor",
+        "utc": "2026-12-26T16:49:57.275551+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/executive-resume-editor",
+        "utc": "2026-12-26T16:49:55.280092+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=executive-resume-editor",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "cv-plain-english",
+      "title": "Resume Receipts",
+      "collection": "resume-receipts",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/resume-receipts/cv-plain-english",
+        "utc": "2026-12-26T16:49:59.824699+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/cv-plain-english",
+        "utc": "2026-12-26T16:49:59.697392+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=cv-plain-english",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "exchange-business-metrics",
+      "title": "Web3 to Fintech",
+      "collection": "web3-to-fintech",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/web3-to-fintech/exchange-business-metrics",
+        "utc": "2026-12-26T16:49:59.203033+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/exchange-business-metrics",
+        "utc": "2026-12-26T16:50:04.988459+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=exchange-business-metrics",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "crypto-resume-writer",
+      "title": "Web3 to Fintech",
+      "collection": "web3-to-fintech",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/web3-to-fintech/crypto-resume-writer",
+        "utc": "2026-12-26T16:50:04.500614+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/crypto-resume-writer",
+        "utc": "2026-12-26T16:50:07.557069+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=crypto-resume-writer",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "crypto-to-fintech-translator",
+      "title": "Web3 to Fintech",
+      "collection": "web3-to-fintech",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/web3-to-fintech/crypto-to-fintech-translator",
+        "utc": "2026-12-26T16:50:05.467433+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/crypto-to-fintech-translator",
+        "utc": "2026-12-26T16:50:12.420629+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=crypto-to-fintech-translator",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "web3-commercial-storytelling",
+      "title": "Web3 to Fintech",
+      "collection": "web3-to-fintech",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/web3-to-fintech/web3-commercial-storytelling",
+        "utc": "2026-12-26T16:50:12.525168+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/web3-commercial-storytelling",
+        "utc": "2026-12-26T16:50:11.606832+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=web3-commercial-storytelling",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "github-portfolio-qa",
+      "title": "Portfolio Preflight",
+      "collection": "portfolio-preflight",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/portfolio-preflight/github-portfolio-qa",
+        "utc": "2026-12-26T16:50:12.422101+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/github-portfolio-qa",
+        "utc": "2026-12-26T16:50:19.631990+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=github-portfolio-qa",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "workflow-isolation",
+      "title": "Portfolio Preflight",
+      "collection": "portfolio-preflight",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/portfolio-preflight/workflow-isolation",
+        "utc": "2026-12-26T16:50:16.680785+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/workflow-isolation",
+        "utc": "2026-12-26T16:50:19.685897+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=workflow-isolation",
+        "returned": 2,
+        "matched": false
+      }
+    },
+    {
+      "name": "agent-skill-architect",
+      "title": "Skill Stress Test",
+      "collection": "skill-stress-test",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/skill-stress-test/agent-skill-architect",
+        "utc": "2026-12-26T16:50:18.480617+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/agent-skill-architect",
+        "utc": "2026-12-26T16:50:26.805034+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=agent-skill-architect",
+        "returned": 12,
+        "matched": false
+      }
+    },
+    {
+      "name": "agent-skill-quality-auditor",
+      "title": "Skill Stress Test",
+      "collection": "skill-stress-test",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/skill-stress-test/agent-skill-quality-auditor",
+        "utc": "2026-12-26T16:50:27.356608+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/agent-skill-quality-auditor",
+        "utc": "2026-12-26T16:50:28.281631+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=agent-skill-quality-auditor",
+        "returned": 3,
+        "matched": false
+      }
+    },
+    {
+      "name": "agent-skill-conflict-detector",
+      "title": "Skill Stress Test",
+      "collection": "skill-stress-test",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/skill-stress-test/agent-skill-conflict-detector",
+        "utc": "2026-12-26T16:50:27.882471+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/agent-skill-conflict-detector",
+        "utc": "2026-12-26T16:50:39.733309+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=agent-skill-conflict-detector",
+        "returned": 2,
+        "matched": false
+      }
+    },
+    {
+      "name": "agent-skill-benchmark-lab",
+      "title": "Skill Stress Test",
+      "collection": "skill-stress-test",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/skill-stress-test/agent-skill-benchmark-lab",
+        "utc": "2026-12-26T16:50:35.407877+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/agent-skill-benchmark-lab",
+        "utc": "2026-12-26T16:50:36.484051+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=agent-skill-benchmark-lab",
+        "returned": 2,
+        "matched": false
+      }
+    },
+    {
+      "name": "agent-skill-lifecycle-manager",
+      "title": "Skill Stress Test",
+      "collection": "skill-stress-test",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/skill-stress-test/agent-skill-lifecycle-manager",
+        "utc": "2026-12-26T16:50:39.793031+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/agent-skill-lifecycle-manager",
+        "utc": "2026-12-26T16:50:43.265636+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=agent-skill-lifecycle-manager",
+        "returned": 6,
+        "matched": false
+      }
+    },
+    {
+      "name": "global-search-radar",
+      "title": "Search Passport",
+      "collection": "search-passport",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/search-passport/global-search-radar",
+        "utc": "2026-12-26T16:50:41.905963+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/global-search-radar",
+        "utc": "2026-12-26T16:50:44.952535+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=global-search-radar",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "personal-entity-builder",
+      "title": "Search Passport",
+      "collection": "search-passport",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/search-passport/personal-entity-builder",
+        "utc": "2026-12-26T16:50:44.761953+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/personal-entity-builder",
+        "utc": "2026-12-26T16:50:48.636781+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=personal-entity-builder",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "recruiter-search-optimiser",
+      "title": "Search Passport",
+      "collection": "search-passport",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/search-passport/recruiter-search-optimiser",
+        "utc": "2026-12-26T16:50:48.384788+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/recruiter-search-optimiser",
+        "utc": "2026-12-26T16:50:50.512838+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=recruiter-search-optimiser",
+        "returned": 1,
+        "matched": false
+      }
+    },
+    {
+      "name": "ai-citation-auditor",
+      "title": "Search Passport",
+      "collection": "search-passport",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/search-passport/ai-citation-auditor",
+        "utc": "2026-12-26T16:50:54.083820+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/ai-citation-auditor",
+        "utc": "2026-12-26T16:50:51.321548+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=ai-citation-auditor",
+        "returned": 1,
+        "matched": false
+      }
+    },
+    {
+      "name": "github-discovery-engine",
+      "title": "Search Passport",
+      "collection": "search-passport",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/search-passport/github-discovery-engine",
+        "utc": "2026-12-26T16:50:58.060627+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/github-discovery-engine",
+        "utc": "2026-12-26T16:50:59.732424+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=github-discovery-engine",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "agent-skill-visibility-tracker",
+      "title": "Search Passport",
+      "collection": "search-passport",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/search-passport/agent-skill-visibility-tracker",
+        "utc": "2026-12-26T16:50:57.901076+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/agent-skill-visibility-tracker",
+        "utc": "2026-12-26T16:50:58.224652+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=agent-skill-visibility-tracker",
+        "returned": 2,
+        "matched": false
+      }
+    },
+    {
+      "name": "search-passport",
+      "title": "Search Passport",
+      "collection": "search-passport",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/search-passport/search-passport",
+        "utc": "2026-12-26T16:51:03.304813+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/search-passport",
+        "utc": "2026-12-26T16:51:06.445031+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=search-passport",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "caseforge",
+      "title": "CaseForge",
+      "collection": "caseforge",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/caseforge/caseforge",
+        "utc": "2026-12-26T16:51:05.896744+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/caseforge",
+        "utc": "2026-12-26T16:51:06.794729+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=caseforge",
+        "returned": 2,
+        "matched": false
+      }
+    },
+    {
+      "name": "dashboard-foundry",
+      "title": "CaseForge",
+      "collection": "caseforge",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/caseforge/dashboard-foundry",
+        "utc": "2026-12-26T16:51:18.018575+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/dashboard-foundry",
+        "utc": "2026-12-26T16:51:17.385436+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=dashboard-foundry",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "thesis-to-portfolio",
+      "title": "CaseForge",
+      "collection": "caseforge",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/caseforge/thesis-to-portfolio",
+        "utc": "2026-12-26T16:51:19.566749+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/thesis-to-portfolio",
+        "utc": "2026-12-26T16:51:19.597335+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=thesis-to-portfolio",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "growth-autopsy",
+      "title": "Growth Autopsy",
+      "collection": "growth-autopsy",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/growth-autopsy/growth-autopsy",
+        "utc": "2026-12-26T16:51:24.368984+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/growth-autopsy",
+        "utc": "2026-12-26T16:51:26.735372+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=growth-autopsy",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "budget-surgeon",
+      "title": "Growth Autopsy",
+      "collection": "growth-autopsy",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/growth-autopsy/budget-surgeon",
+        "utc": "2026-12-26T16:51:28.317508+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/budget-surgeon",
+        "utc": "2026-12-26T16:51:26.233046+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=budget-surgeon",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "retention-lab",
+      "title": "Growth Autopsy",
+      "collection": "growth-autopsy",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/growth-autopsy/retention-lab",
+        "utc": "2026-12-26T16:51:30.820817+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/retention-lab",
+        "utc": "2026-12-26T16:51:37.569644+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=retention-lab",
+        "returned": 6,
+        "matched": false
+      }
+    },
+    {
+      "name": "offer-or-noise",
+      "title": "Growth Autopsy",
+      "collection": "growth-autopsy",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/growth-autopsy/offer-or-noise",
+        "utc": "2026-12-26T16:51:30.964972+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/offer-or-noise",
+        "utc": "2026-12-26T16:51:37.677312+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=offer-or-noise",
+        "returned": 0,
+        "matched": false
+      }
+    },
+    {
+      "name": "launch-commander",
+      "title": "Growth Autopsy",
+      "collection": "growth-autopsy",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/growth-autopsy/launch-commander",
+        "utc": "2026-12-26T16:51:36.901691+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/launch-commander",
+        "utc": "2026-12-26T16:51:36.920727+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=launch-commander",
+        "returned": 1,
+        "matched": false
+      }
+    },
+    {
+      "name": "vendor-negotiator",
+      "title": "Growth Autopsy",
+      "collection": "growth-autopsy",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/growth-autopsy/vendor-negotiator",
+        "utc": "2026-12-26T16:51:41.896698+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/vendor-negotiator",
+        "utc": "2026-12-26T16:51:42.616590+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=vendor-negotiator",
+        "returned": 11,
+        "matched": false
+      }
+    },
+    {
+      "name": "portfolio-builder",
+      "title": "Career OS",
+      "collection": "career-os",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/career-os/portfolio-builder",
+        "utc": "2026-12-26T16:51:42.648598+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/portfolio-builder",
+        "utc": "2026-12-26T16:51:46.196368+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=portfolio-builder",
+        "returned": 22,
+        "matched": false
+      }
+    },
+    {
+      "name": "career-os",
+      "title": "Career OS",
+      "collection": "career-os",
+      "single": {
+        "url": "https://www.skills.sh/sebguo/career-os/career-os",
+        "utc": "2026-12-26T16:51:47.449388+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "bundle": {
+        "url": "https://www.skills.sh/sebguo/fintech-agent-skills/career-os",
+        "utc": "2026-12-26T16:51:47.417430+00:00",
+        "http": 200,
+        "state": "unavailable"
+      },
+      "search": {
+        "url": "https://skills.sh/api/search?q=career-os",
+        "returned": 5,
+        "matched": false
+      }
+    }
+  ],
+  "references": {
+    "resume-receipts": {
+      "query": "\"github.com/SebGuo/resume-receipts\" in:body is:public -user:SebGuo",
+      "results": 0
+    },
+    "web3-to-fintech": {
+      "query": "\"github.com/SebGuo/web3-to-fintech\" in:body is:public -user:SebGuo",
+      "results": 0
+    },
+    "portfolio-preflight": {
+      "query": "\"github.com/SebGuo/portfolio-preflight\" in:body is:public -user:SebGuo",
+      "results": 0
+    },
+    "skill-stress-test": {
+      "query": "\"github.com/SebGuo/skill-stress-test\" in:body is:public -user:SebGuo",
+      "results": 0
+    },
+    "search-passport": {
+      "query": "\"github.com/SebGuo/search-passport\" in:body is:public -user:SebGuo",
+      "results": 0
+    },
+    "caseforge": {
+      "query": "\"github.com/SebGuo/caseforge\" in:body is:public -user:SebGuo",
+      "results": 0
+    },
+    "growth-autopsy": {
+      "query": "\"github.com/SebGuo/growth-autopsy\" in:body is:public -user:SebGuo",
+      "results": 0
+    },
+    "career-os": {
+      "query": "\"github.com/SebGuo/career-os\" in:body is:public -user:SebGuo",
+      "results": 0
+    },
+    "fintech-agent-skills": {
+      "query": "\"github.com/SebGuo/fintech-agent-skills\" in:body is:public -user:SebGuo",
+      "results": 0
+    }
+  }
+}
