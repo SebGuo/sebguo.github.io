@@ -4,10 +4,14 @@
 
 Strategy & Operations · Product Operations · Business Analytics
 
+[View CV](https://sebguo.github.io/cv/) · [Recruiter profile](https://sebguo.github.io/profile/) · [Español](https://sebguo.github.io/es/) · [简体中文](https://sebguo.github.io/zh/)
+
+**Start with [UK acquisition economics](https://sebguo.github.io/cases/m02/).** I allocated $300,000+ across 30+ UK campaigns. In Q4 2025, customer acquisition cost fell 25% and marketing ROI rose 35% versus Q3. The public model uses generated records to show how to compare seven channels after partner payouts. The quarterly results come from my work at MEXC.
+
 | Case study | Interactive dashboard | Source |
 |---|---|---|
-| [M01 · App Distribution & Mobile Web Access](https://sebguo.github.io/cases/m01/) | [Dashboard](https://sebguo.github.io/global-app-distribution-operations/) | [Code](https://github.com/SebGuo/global-app-distribution-operations) |
 | [M02 · Growth Strategy & Unit Economics](https://sebguo.github.io/cases/m02/) | [Dashboard](https://sebguo.github.io/exchange-growth-analytics/results/) | [Code](https://github.com/SebGuo/exchange-growth-analytics) |
+| [M01 · App Distribution & Mobile Web Access](https://sebguo.github.io/cases/m01/) | [Dashboard](https://sebguo.github.io/global-app-distribution-operations/) | [Code](https://github.com/SebGuo/global-app-distribution-operations) |
 | [M03 · Commercial Strategy & Investment](https://sebguo.github.io/cases/m03/) | [Dashboard](https://sebguo.github.io/event-commercial-analytics/) | [Code](https://github.com/SebGuo/event-commercial-analytics) |
 | [M04 · Customer Lifecycle & Reactivation](https://sebguo.github.io/cases/m04/) | [Dashboard](https://sebguo.github.io/customer-reactivation-analytics/) | [Code](https://github.com/SebGuo/customer-reactivation-analytics) |
 | [M05 · Campaign Portfolio Operations](https://sebguo.github.io/cases/m05/) | [Dashboard](https://sebguo.github.io/campaign-portfolio-operations/) | [Code](https://github.com/SebGuo/campaign-portfolio-operations) |
