@@ -38,7 +38,7 @@ if (filters) {
   function display(view) {
     for (const card of cards) {
       const match = view === 'projects'
-        ? card.hasAttribute('data-highlight') || card.dataset.group === 'Social'
+        ? card.hasAttribute('data-highlight')
         : view === 'work' || card.dataset.group === view;
       card.hidden = !match;
     }
@@ -51,8 +51,7 @@ if (filters) {
     allLink.hidden = view === 'work' || view === 'Social';
     section.querySelector('.groupfoot').hidden = studies.hidden && allLink.hidden;
     section.classList.toggle('media-only', view === 'Social');
-    status.textContent = view === 'projects' ? 'Four highlighted cases and one independent media project' :
-      cards.filter(c => !c.hidden).length + (view === 'Social' ? ' project shown' : ' projects shown');
+    status.textContent = cards.filter(c => !c.hidden).length + (view === 'Social' ? ' project shown' : ' projects shown');
   }
   function followHash() {
     const fragment = location.hash.slice(1);

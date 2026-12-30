@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Product Commercialisation | Sebastian Guo</title>
+<meta name="description" content="How I priced seven AI tools and a bundle. Explore an interactive model of channel conversion, order value and net receipts."><meta name="author" content="Sebastian Guo">
+<link rel="canonical" href="https://sebguo.github.io/cases/p02/"><meta property="og:url" content="https://sebguo.github.io/cases/p02/">
+<meta property="og:type" content="article"><meta property="og:title" content="AI Product Commercialisation | Sebastian Guo"><meta property="og:description" content="How I priced seven AI tools and a bundle. Explore an interactive model of channel conversion, order value and net receipts.">
+<meta name="theme-color" content="#070c14"><link rel="icon" href="../../assets/mark.svg?v=2">
+<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=15"><link rel="stylesheet" href="../../assets/product.css">
+<script src="../../assets/site.js?v=8" defer></script><script src="p02.js" defer></script></head>
+<body id="top"><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="identity" href="../../" aria-label="Sebastian Guo home"><img src="../../assets/mark.svg?v=2" alt="" width="42" height="42"><span>Sebastian Guo</span></a>
+<button class="navtoggle" hidden aria-controls="primary-nav" aria-expanded="false" type="button">Menu <span aria-hidden="true"></span></button>
+<nav id="primary-nav" aria-label="Main"><a href="../../#about">Experience</a><a href="../../#projects">Projects</a><a href="../../#education">Education</a><a href="../../#skills">Skills</a><a href="#contact">Contact</a>
+<a class="network" href="https://www.linkedin.com/in/sebastian-guo/">LinkedIn ↗</a><a class="source" href="https://github.com/SebGuo">GitHub ↗</a></nav>
+<a class="cvlink" href="../../cv/">View CV</a>
+</div></header>
+<main class="wrap lab ai-p02" id="main"><a class="back" href="../../#AI">← AI Products</a>
+<div class="labhead">
+<div><div class="eyebrow">P02 &nbsp; / &nbsp; Independent project</div><h1>AI Product Commercialisation</h1>
+<p>I kept 34 skills free and built seven paid tools for repeated work. Buyers get a local CSV workflow, an Excel template and an example report. I priced the tools from $10.99 to $24.99.</p>
+<div class="cta"><a href="#dashboard">Explore the dashboard ↓</a><a href="../../agent-skills/#pro">View the catalogue ↗</a></div></div>
+<aside class="focal"><div class="eyebrow">Fintech Career Kit &nbsp; / &nbsp; List prices</div><strong>$19.99</strong>
+<div class="compare"><div><span>Separately</span><i></i><b>$25.98</b></div><div><span>Bundle</span><i></i><b>$19.99</b></div></div>
+<p>The bundle saves $5.99. To match the gross revenue from selling both tools together at full price, I would need <b>30% more orders</b>.</p></aside>
+</div>
+<section class="console" id="dashboard" aria-labelledby="dashTitle">
+<div class="cap"><div><div class="eyebrow">01 &nbsp; / &nbsp; Commercial dashboard</div><h2 id="dashTitle">Which channel earns more per visit?</h2></div><span class="tag" id="source">Illustrative data</span></div>
+<p class="hint" id="disclosure">This example uses published prices and fictional traffic, orders and fees. It shows how I would assess demand. No sales results are reported here.</p>
+<noscript>Enable JavaScript to compare channels and run the pricing model. The prices and break-even calculation above are available without it.</noscript>
+<div id="panel" hidden>
+<div class="controls"><label>Acquisition channel<select id="channel"><option value="">All channels</option></select></label>
+<label>Demo placement<select id="variant"><option value="">Both variants</option><option value="A">A · Below the tools</option><option value="B">B · Above the tools</option></select></label>
+<button id="reset" type="button">Reset example</button></div>
+<div aria-live="polite" aria-atomic="true" id="insight" class="insight"></div>
+<div class="stats" id="stats"></div>
+<div class="dual"><section><h3>From visit to purchase</h3><div id="funnel"></div><p class="fine" id="rates"></p></section>
+<section><h3>Net receipts per visit</h3><div id="distribution"></div><p class="fine">Compare channels at the selected demo placement. Net receipts deduct refunds and fees before acquisition costs.</p></section></div>
+<div class="dual"><section><h3>Demo placement test</h3><div id="ab"></div><p class="fine" id="lift"></p></section>
+<section><h3>Orders by product</h3><div id="mix"></div><p class="fine" id="bundle"></p></section></div>
+<details id="io"><summary>Use your own figures or download the data</summary>
+<p>Download the example CSV, replace the counts with totals for one reporting period, then open the file here. Use one row per channel and variant. Files stay in this tab. The model assumes one paid item per order at the listed USD price.</p>
+<div class="ioBar"><button id="template" type="button">Example CSV ↓</button><button type="button" id="export">Filtered CSV ↓</button><label class="openFile">Open CSV<input type="file" id="upload" accept=".csv,text/csv"></label></div>
+<p class="fine">Use plain, comma-separated values without quotes. Enter amounts in cents. Channel names can contain letters, numbers, spaces and hyphens. Keep A and B distinct. Use aggregate data only.</p><p id="fileStatus" role="status"></p></details>
+<details><summary>How the metrics are calculated</summary>
+<p>Each attributed visit follows one path from impression to visit, demo, product click and order. Count each stage once per visit. Assign the source at entry and keep it through checkout. For this model, all visits come from clicks, and only orders following a demo enter the funnel.</p>
+<p>Click-through rate = visits ÷ impressions. Demo usage = demo visits ÷ visits. Purchase conversion = orders ÷ visits. Average order value = gross sales ÷ orders. Net receipts = gross sales less refunds and platform fees. Contribution also deducts acquisition spend. Taxes, labour and fixed costs are outside this model.</p>
+<p>The A/B comparison uses both variants in the selected channel. Relative lift = B conversion ÷ A conversion − 1. Missing denominators display a dash. The comparison is descriptive and cannot establish causation.</p></details>
+</div></section>
+<section class="storyline"><div class="eyebrow">02 &nbsp; / &nbsp; Pricing decision</div><h2>How much volume would cover the discount?</h2>
+<p class="hint">A resume tool at $14.99 and an interview tool at $10.99 cost $25.98 together. Move the bundle price to see how many orders would match 100 full-price pairs.</p>
+<div class="pricing"><div><label for="price">Bundle price <output id="money" for="price">$19.99</output></label><input id="price" type="range" min="1099" max="2598" step="1" value="1999"><div class="ends"><span>$10.99</span><span>$25.98</span></div><button id="restore" type="button">Use listed price</button></div>
+<div aria-live="polite"><strong id="pairs">130 orders</strong><p id="required">30 extra orders to match $2,598 in gross revenue.</p><p class="fine">Whole orders rounded up. This assumes every full-price buyer wanted both products.</p></div></div></section>
+<section class="storyline"><div class="eyebrow">03 &nbsp; / &nbsp; Go-to-market</div><h2>What I would test next</h2>
+<div class="three"><article><h3>Start with one task</h3><p>I built a free calculator so visitors can diagnose a conversion drop before committing to a paid CSV tool. The next test compares a demo above and below the catalogue.</p><a href="../../agent-skills/#conversion-drop">Try the calculator ↗</a></article>
+<article><h3>Trace the handoff</h3><p>I tagged links from GitHub and the product guide by source and placement. To measure sales by channel, I would reconcile tagged visits with marketplace orders and keep unmatched orders separate.</p><a href="../../agent-skills/trends/">Review discoverability ↗</a></article>
+<article><h3>Check for lost sales</h3><p>A discounted kit can replace two full-price sales. I would compare net receipts per eligible visitor against separate offers, then check refunds before expanding the bundle.</p><a href="../../agent-skills/#pro">Compare the seven tools ↗</a></article></div></section>
+<div class="sources"><a href="../p01/">Workflow evaluation ↗</a><a href="https://github.com/SebGuo/fintech-agent-skills">Source collection ↗</a><a href="../../cv/">View CV ↗</a></div>
+<nav class="flip" aria-label="Browse cases"><a href="../m01/"><span>← M01</span><span>Mobile access</span></a><a href="../p01/"><span>P01 →</span><span>Agent workflows</span></a></nav></main>
+<footer id="contact"><div class="wrap"><div class="contactrow">
+<div><div class="label">Contact</div><h2>Sebastian Guo</h2><p>Barcelona, Spain</p></div>
+<div class="emails"><span>Primary email</span><a href="mailto:sebastianguoxy@gmail.com">sebastianguoxy@gmail.com ↗</a>
+<span>UPF alumni email</span><a href="mailto:xinyuan.guo@alum.upf.edu">xinyuan.guo@alum.upf.edu ↗</a></div>
+<div class="accounts"><a href="https://www.linkedin.com/in/sebastian-guo/">LinkedIn ↗</a><a href="https://github.com/SebGuo">GitHub ↗</a><a href="../../#work">All projects →</a></div></div>
+<div class="bottom"><span>© 2026 Sebastian Guo · Independent portfolio</span><a href="#top">Back to top ↑</a></div></div></footer></body></html>

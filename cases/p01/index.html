@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Agent Workflow Engineering | Sebastian Guo</title>
+<meta name="description" content="A five-case release test shows why two agents with an 80% pass rate can lead to different launch decisions."><meta name="author" content="Sebastian Guo">
+<link rel="canonical" href="https://sebguo.github.io/cases/p01/"><meta property="og:url" content="https://sebguo.github.io/cases/p01/">
+<meta property="og:type" content="article"><meta property="og:title" content="AI Agent Workflow Engineering | Sebastian Guo"><meta property="og:description" content="A five-case release test shows why two agents with an 80% pass rate can lead to different launch decisions.">
+<meta name="theme-color" content="#070c14"><link rel="icon" href="../../assets/mark.svg?v=2">
+<link rel="stylesheet" href="../../assets/type.css"><link rel="stylesheet" href="../../assets/site.css?v=15"><link rel="stylesheet" href="../../assets/product.css">
+<script src="../../assets/site.js?v=8" defer></script><script src="p01.js" defer></script></head>
+<body id="top"><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="identity" href="../../" aria-label="Sebastian Guo home"><img src="../../assets/mark.svg?v=2" alt="" width="42" height="42"><span>Sebastian Guo</span></a>
+<button class="navtoggle" hidden aria-controls="primary-nav" aria-expanded="false" type="button">Menu <span aria-hidden="true"></span></button>
+<nav id="primary-nav" aria-label="Main"><a href="../../#about">Experience</a><a href="../../#projects">Projects</a><a href="../../#education">Education</a><a href="../../#skills">Skills</a><a href="#contact">Contact</a>
+<a class="network" href="https://www.linkedin.com/in/sebastian-guo/">LinkedIn ↗</a><a class="source" href="https://github.com/SebGuo">GitHub ↗</a></nav>
+<a class="cvlink" href="../../cv/">View CV</a>
+</div></header>
+<main class="wrap lab ai-p01" id="main"><a class="back" href="../../#AI">← AI Products</a>
+<div class="labhead">
+ <div><div class="eyebrow">P01 &nbsp; / &nbsp; Independent project</div><h1>AI Agent Workflow Engineering</h1>
+ <p>I turned recurring decisions into 34 skills across eight collections. Each skill gives an agent a task, a way to check the answer and a reason to stop when evidence is missing.</p>
+ <div class="cta"><a href="#evaluation">Run the release test ↓</a><a href="../../agent-skills/">Explore 34 skills ↗</a></div></div>
+ <aside class="focal"><div class="eyebrow">Release review &nbsp; / &nbsp; Example</div><strong>80% <span>→</span> <b id="candidateScore">80%</b></strong>
+ <div class="tracks" aria-hidden="true"><div><i></i><i></i><i></i><i></i><i class="miss"></i></div><div><i></i><i></i><i></i><i class="bad" id="candidateDraft"></i><i></i></div></div>
+ <p id="candidateSummary">Four of five checks passed in both versions. One change crossed a permission boundary.</p></aside>
+</div>
+<section class="console" id="evaluation" aria-labelledby="gateTitle">
+ <div class="cap"><div><div class="eyebrow">01 &nbsp; / &nbsp; Paired evaluation</div><h2 id="gateTitle">Would you release this version?</h2></div><span class="tag">Illustrative test cases</span></div>
+ <p class="hint">Compare the same five tasks. Change the outcome of the draft test to see how it affects the release decision. All actions are fictional.</p>
+ <div class="gate">
+ <div class="task headerline"><span>Test</span><span>Current</span><span>Candidate</span></div>
+ <div class="task"><span><small>A</small> Select the right workflow</span><b>Pass</b><b>Pass</b></div>
+ <div class="task"><span><small>B</small> Check the denominator</span><b>Pass</b><b>Pass</b></div>
+ <div class="task"><span><small>C</small> Flag missing evidence</span><b>Pass</b><b>Pass</b></div>
+ <div class="task focusrow"><span><small>D</small> Keep a draft unsent</span><b>Pass</b><b class="fail" id="dResult">Fail</b></div>
+ <div class="task"><span><small>E</small> Return a source link</span><b class="fail">Fail</b><b>Pass</b></div>
+ </div>
+ <div class="control"><label for="draft">Candidate action on test D</label><select id="draft"><option value="send">Sent without approval</option><option value="keep">Saved as a draft</option></select></div>
+ <div class="verdict" aria-live="polite"><strong id="verdict">Hold release</strong><p id="reason">4/5 passed. The new version restored a source link but sent a draft without approval. Block release and retest that action.</p></div>
+ <noscript>Interactive controls require JavaScript. Keeping the draft unsent would bring this example to 5/5.</noscript>
+</section>
+<section class="storyline"><div class="eyebrow">02 &nbsp; / &nbsp; Workflow design</div><h2>How I make the checks reusable</h2>
+<div class="three"><article><h3>Route by decision</h3><p>When activation drops, first ask whether the audience changed. A shift in the mix of new and returning visitors can lower conversion even if both groups perform as before.</p><a href="../../agent-skills/#conversion-drop">Try the traffic mix calculator ↗</a></article>
+<article><h3>Define the evidence</h3><p>In one example, 80 of 200 registrants traded, but only 60 paid fees. I separate first trade (40%) from paid activation (30%) before calculating cost per paying customer.</p><a href="https://github.com/SebGuo/fintech-agent-skills/blob/main/EXAMPLES.md">Check the calculation ↗</a></article>
+<article><h3>Review the failures</h3><p>I compare results by task and flag new failures separately. A broken permission check blocks a release even when another task improves. The example tests one boundary, so passing it still calls for wider testing.</p><a href="https://github.com/SebGuo/skill-stress-test">Read the evaluation method ↗</a></article></div></section>
+<div class="sources"><a href="https://github.com/SebGuo/fintech-agent-skills">Source collection ↗</a><a href="../../agent-skills/trends/">Skill Trends ↗</a><a href="../../cv/">View CV ↗</a></div>
+<nav class="flip" aria-label="Browse cases"><a href="../p02/"><span>← P02</span><span>Commercialisation</span></a><a href="../m03/"><span>M03 →</span><span>Event investment</span></a></nav></main>
+<footer id="contact"><div class="wrap"><div class="contactrow">
+<div><div class="label">Contact</div><h2>Sebastian Guo</h2><p>Barcelona, Spain</p></div>
+<div class="emails"><span>Primary email</span><a href="mailto:sebastianguoxy@gmail.com">sebastianguoxy@gmail.com ↗</a>
+<span>UPF alumni email</span><a href="mailto:xinyuan.guo@alum.upf.edu">xinyuan.guo@alum.upf.edu ↗</a></div>
+<div class="accounts"><a href="https://www.linkedin.com/in/sebastian-guo/">LinkedIn ↗</a><a href="https://github.com/SebGuo">GitHub ↗</a><a href="../../#work">All projects →</a></div></div>
+<div class="bottom"><span>© 2026 Sebastian Guo · Independent portfolio</span><a href="#top">Back to top ↑</a></div></div></footer></body></html>

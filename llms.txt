@@ -10,6 +10,11 @@
 - [Español](https://sebguo.github.io/es/)
 - [简体中文](https://sebguo.github.io/zh/)
 
+## Independent AI products
+
+- [Product commercialisation](https://sebguo.github.io/cases/p02/) covers seven listed tools, pricing and one bundle. All sample dashboard traffic and financial outputs are illustrative.
+- [Agent workflow engineering](https://sebguo.github.io/cases/p01/) shows a release check with five example cases.
+
 ## Agent skills
 
 - [34 skills and original instructions](https://sebguo.github.io/agent-skills/llms.txt)

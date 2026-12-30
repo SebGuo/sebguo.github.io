@@ -740,3 +740,12 @@ footer{padding-bottom:env(safe-area-inset-bottom,0px)}
  .bar .cvlink{padding-inline:10px}
  .bar .identity img{width:32px;height:32px}
 }
+
+/* Project collections */
+.ai-p02{--accent:#faafc8}.ai-p01{--accent:#b9a5ff}
+.intro .ai-inline{color:#a7eaff;text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#5890a7}
+.workbar .filters a{white-space:nowrap;gap:4px;flex-direction:row}
+.workbar .filters a span{margin:0}
+@media (max-width:1020px){.workbar{flex-direction:column;align-items:flex-start}}
+@media (max-width:790px){.workbar .filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:3px}.workbar .filters a{font-size:clamp(12.5px,2.7vw,15px);padding:0 1px;min-height:43px}.workbar .filters a span{font-size:11px}}
+@media (max-width:385px){.workbar .filters{grid-template-columns:1.04fr .86fr 1.15fr}.workbar .filters a{font-size:12px;gap:2px}.workbar .filters a span{font-size:10px}}

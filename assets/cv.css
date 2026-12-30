@@ -107,3 +107,51 @@ li::marker{color:#7ec2e0}
  .second-role{padding-top:3pt;border-color:#94afbc}
  article{break-inside:avoid}
 }
+
+.quick{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px;margin-top:12px;font-size:14px}
+@media screen{
+ .quick a{color:#81e7d4}
+ #ai-products{scroll-margin-top:85px}
+ #ai-products h2{color:#81e7d4;border-color:#315f69}
+ #ai-products .case{border-left:2px solid #55bcac;padding:2px 0 2px clamp(12px,2vw,20px)}
+ #ai-products .related a{color:#81e7d4}
+ .case h3 a:hover{color:#9ce7ff}
+ .case .related{gap:4px 15px}
+ li,.intro,.case p{max-width:84ch}
+ .contacts a,.ref-list a{overflow-wrap:anywhere}
+ time{font-variant-numeric:tabular-nums}
+ .role{font-size:15px}
+}
+@media screen and (min-width:950px){
+ li,.intro,.case p{text-align:justify;hyphens:auto}
+}
+@media screen and (max-width:740px){
+ .quick{font-size:13px;gap:6px 15px}
+ .role{font-size:14px}
+ .intro{margin-top:16px}
+}
+@media print{
+ .quick{font-size:8.6pt;gap:0 12pt;margin-top:3pt}
+ .sheet:last-child{font-size:9pt;line-height:1.21}
+ .sheet:last-child .case h3{font-size:9.6pt}
+ .sheet:last-child article+article{margin-top:3.3pt}
+ .sheet:last-child .case p{margin-top:1pt}
+ .sheet:last-child .competencies{gap:1pt}
+ .sheet:last-child .competencies>div{grid-template-columns:104pt 1fr}
+ .sheet:last-child .competencies dt{font-size:9pt}
+ .sheet:last-child h2{margin-bottom:3pt}
+ .scope,.university{margin-bottom:3pt}
+ .case .related{margin-top:0}
+ .intro,li,.case p{text-align:justify}
+}
+
+
+@media print{
+ .sheet:not(:last-child){font-size:9.9pt;line-height:1.32}
+ .sheet:not(:last-child) article+article{margin-top:7pt}
+ .sheet:not(:last-child) .row+p,.sheet:not(:last-child) p+p,.sheet:not(:last-child) ul,.sheet:not(:last-child) li+li{margin-top:2.5pt}
+ .sheet:not(:last-child) h2{margin-top:10pt;margin-bottom:5pt}
+ .sheet:not(:last-child) h4{margin-top:5pt}
+ .sheet:not(:last-child) .related{margin-top:3pt}
+ .sheet:not(:last-child) h3{font-size:10.6pt}
+}

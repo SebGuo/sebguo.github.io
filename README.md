@@ -12,6 +12,8 @@ Strategy & Operations · Product Operations · Business Analytics
 |---|---|---|
 | [M02 · Growth Strategy & Unit Economics](https://sebguo.github.io/cases/m02/) | [Dashboard](https://sebguo.github.io/exchange-growth-analytics/results/) | [Code](https://github.com/SebGuo/exchange-growth-analytics) |
 | [M01 · App Distribution & Mobile Web Access](https://sebguo.github.io/cases/m01/) | [Dashboard](https://sebguo.github.io/global-app-distribution-operations/) | [Code](https://github.com/SebGuo/global-app-distribution-operations) |
+| [P02 · AI Product Commercialisation](https://sebguo.github.io/cases/p02/) | [Commercial dashboard with example data](https://sebguo.github.io/cases/p02/#dashboard) | [Product catalogue](https://sebguo.github.io/agent-skills/#pro) |
+| [P01 · AI Agent Workflow Engineering](https://sebguo.github.io/cases/p01/) | [Release test](https://sebguo.github.io/cases/p01/#evaluation) | [Code](https://github.com/SebGuo/fintech-agent-skills) |
 | [M03 · Commercial Strategy & Investment](https://sebguo.github.io/cases/m03/) | [Dashboard](https://sebguo.github.io/event-commercial-analytics/) | [Code](https://github.com/SebGuo/event-commercial-analytics) |
 | [M04 · Customer Lifecycle & Reactivation](https://sebguo.github.io/cases/m04/) | [Dashboard](https://sebguo.github.io/customer-reactivation-analytics/) | [Code](https://github.com/SebGuo/customer-reactivation-analytics) |
 | [M05 · Campaign Portfolio Operations](https://sebguo.github.io/cases/m05/) | [Dashboard](https://sebguo.github.io/campaign-portfolio-operations/) | [Code](https://github.com/SebGuo/campaign-portfolio-operations) |
@@ -34,7 +36,7 @@ DM Mono, Fraunces and Inter are bundled under the SIL Open Font License. Notices
 
 ## Interface and credits
 
-The same URL serves mobile and desktop. The collection filters work with browser history. All twelve projects remain available without JavaScript. Small screens use portrait dashboard previews, and each preview links to the interactive analysis.
+The same URL serves mobile and desktop. The collection filters work with browser history. All fourteen projects remain available without JavaScript. Small screens use portrait dashboard previews, and each preview links to the interactive analysis.
 
 The Barcelona illustration on the homepage was created for this portfolio. The flow diagram in [M01](https://sebguo.github.io/cases/m01/#signups) groups [M01 simulated registrations](https://github.com/SebGuo/global-app-distribution-operations/blob/main/results/funnel.csv) by acquisition channel and registration route. The width of each band corresponds to the number of signups. Creators and Partners correspond to KOL and BD in the source data.
 
